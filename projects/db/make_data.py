@@ -195,9 +195,26 @@ for _ in range(FUTURE_COUNT):
 completed_appointments = [a for a in appointments if a["status"] == "completed"]
  
 # ----------------------------------------------------- appointment_treatments
+def pick_treatments_within(max_minutes):
+    candidates = GIVABLE_TREATMENT_IDS.copy()
+    random.shuffle(candidates)
+    chosen = []
+    total = 0
+    target_count = random.randint(1, 3)
+    for tid in candidates:
+        treatment = TREATMENT_BY_ID[tid]
+        if len(chosen) >= target_count:
+            break
+        if total + treatment["standard_minutes"] <= max_minutes:
+            chosen.append(tid)
+            total += treatment["standard_minutes"]
+    if not chosen:
+        chosen = [min(candidates, key=lambda tid: TREATMENT_BY_ID[tid]["standard_minutes"])]
+    return chosen
+
 appointment_treatments = []
 for appt in completed_appointments:
-    treatment_ids = random.sample(GIVABLE_TREATMENT_IDS, random.randint(1, 3))
+    treatment_ids = pick_treatments_within(60)
     for tid in treatment_ids:
         treatment = TREATMENT_BY_ID[tid]
         appointment_treatments.append({
@@ -206,6 +223,11 @@ for appt in completed_appointments:
             "price_charged": round(treatment["price"] * random.uniform(0.95, 1.05), 2),
             "minutes_spent": treatment["standard_minutes"],
         })
+
+for appt in completed_appointments:
+    total_minutes = sum(row["minutes_spent"] for row in appointment_treatments
+                         if row["appointment_id"] == appt["appointment_id"])
+    appt["length_minutes"] = next(length for length in LENGTHS if length >= total_minutes)
  
 # break the rule on purpose in exactly two rows: minutes spent on a completed
 # appointment exceed the appointment's own length_minutes

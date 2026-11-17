@@ -1,0 +1,613 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.25.2",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "c12abda13575876c0fd7d0bf1b454c59",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "48f9ce6933b2bd65fba06745776b6bb9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "decbf9ca5b6fc491be3c8c009fd8d372",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "05c7196ca6ab8e557b0c78302945dd29",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "e32e25d75df888a37e1a5f5e0865e1fa",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "ce6cd463543d5ecadd7dcd289f339513",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"reading-it-back\">Reading It Back</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "a34a4ea9b75dcd303cbe922d7f1fcf6e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">I would do a left join with all 300 patients to preserve in the result. Every patient in this dataset has at most 1 referral. R is either 0 or 1. There is no fan out multiplication blowing up the row count (1xA=A). All 3200 Appointments each produce exactly 1 row 3200 rows total, with referral data attached where available or null where a patient has zero referrals. 20 patients with 0 appointments (who each have 1 referral) are kept in the dataset with the left join with null appointment values, adding 20 rows</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "4b9312f72c2de04010904bd35cfb17d5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-many-completed-appointments-and-how-much-revenue-did-each-therapist-bring-in-last-month\">How many completed appointments and how much revenue did each therapist bring in last month?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "83e47d4d13b5a097c07bb7f39ab7f751",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='RGSE-0' random-id='a4500d39-a716-bfbf-538d-89f918d300a6'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Linda Johnson&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:24,&#92;&quot;revenue&#92;&quot;:&#92;&quot;2376.35&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Jessica Anderson&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:40,&#92;&quot;revenue&#92;&quot;:&#92;&quot;3466.71&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:3,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Michael Wright&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:34,&#92;&quot;revenue&#92;&quot;:&#92;&quot;3132.94&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:4,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Donna Ramirez&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:27,&#92;&quot;revenue&#92;&quot;:&#92;&quot;2852.00&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:5,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Mary Garcia&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:32,&#92;&quot;revenue&#92;&quot;:&#92;&quot;2775.18&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:6,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Joseph Allen&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:38,&#92;&quot;revenue&#92;&quot;:&#92;&quot;3237.93&#92;&quot;}]&quot;' data-total-rows='6' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;therapist_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;therapist_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;completed_appointments&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "a0a738e0d0b4d70392a5b08476e7e6ab",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Jessica Anderson generated the most revenue last month at $3,466.71 across 40 completed appointments, leading all six therapists whose earnings ranged down to Linda Johnson's $2,376.35 across 24 appointments</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "a17b5e6b9d3c7ccd503aabc57f5ef16a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"whats-the-no-show-rate-for-each-therapist-and-for-each-day-of-the-week\">What's the no-show rate for each therapist, and for each day of the week?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "825b77e3549c4a29537f36fc53180f0f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Hstk-0' random-id='62ad1aa0-01b2-c64e-c817-78a4a92566c4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Linda Johnson&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:83,&#92;&quot;completed_or_no_show&#92;&quot;:476,&#92;&quot;no_show_rate&#92;&quot;:0.174},{&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Jessica Anderson&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:73,&#92;&quot;completed_or_no_show&#92;&quot;:463,&#92;&quot;no_show_rate&#92;&quot;:0.158},{&#92;&quot;therapist_id&#92;&quot;:3,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Michael Wright&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:58,&#92;&quot;completed_or_no_show&#92;&quot;:434,&#92;&quot;no_show_rate&#92;&quot;:0.134},{&#92;&quot;therapist_id&#92;&quot;:4,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Donna Ramirez&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:63,&#92;&quot;completed_or_no_show&#92;&quot;:472,&#92;&quot;no_show_rate&#92;&quot;:0.133},{&#92;&quot;therapist_id&#92;&quot;:5,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Mary Garcia&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:77,&#92;&quot;completed_or_no_show&#92;&quot;:474,&#92;&quot;no_show_rate&#92;&quot;:0.162},{&#92;&quot;therapist_id&#92;&quot;:6,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Joseph Allen&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:68,&#92;&quot;completed_or_no_show&#92;&quot;:481,&#92;&quot;no_show_rate&#92;&quot;:0.141}]&quot;' data-total-rows='6' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;therapist_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;therapist_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;no_shows&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;completed_or_no_show&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;no_show_rate&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "e123cebe8ec9bbe257acfe7c21b2a1f7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='nWHF-0' random-id='8ae536cb-f375-066b-2f91-d0d898f1c684'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Monday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:84,&#92;&quot;completed_or_no_show&#92;&quot;:556,&#92;&quot;no_show_rate&#92;&quot;:0.151},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Tuesday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:72,&#92;&quot;completed_or_no_show&#92;&quot;:534,&#92;&quot;no_show_rate&#92;&quot;:0.135},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Wednesday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:76,&#92;&quot;completed_or_no_show&#92;&quot;:556,&#92;&quot;no_show_rate&#92;&quot;:0.137},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Thursday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:99,&#92;&quot;completed_or_no_show&#92;&quot;:568,&#92;&quot;no_show_rate&#92;&quot;:0.174},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Friday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:91,&#92;&quot;completed_or_no_show&#92;&quot;:586,&#92;&quot;no_show_rate&#92;&quot;:0.155}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;day_of_week&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;no_shows&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;completed_or_no_show&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;no_show_rate&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "37043c556bb11d2d8637399d495d9869",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Across all six therapists, no-show rates range from a low of 13.3% for Donna Ramirez (63 of 472) and 13.4% for Michael Wright (58 of 434) up to a high of 17.4% for Linda Johnson (83 of 476), with Joseph Allen (14.1%), Jessica Anderson (15.8%), and Mary Garcia (16.2%) falling in between. By day of the week, no-shows peak on Thursday at 17.4% (99 of 568) and Friday at 15.5% (91 of 586), compared to lower rates on Monday (15.1%), Wednesday (13.7%), and Tuesday (13.5%).</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "98cf9f5337ef8a178e54453747d78a64",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-patients-havent-been-seen-in-over-90-days-and-have-nothing-on-the-books\">Which patients haven't been seen in over 90 days and have nothing on the books?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "f817a17a17cf565f4575f96dd442d1b2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ROlb-0' random-id='85256cc6-b3d9-3e8d-3538-6ffeda169418'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;patient_id&#92;&quot;:249,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Charles Nguyen&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6053&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-05-18 10:15:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:274,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Paul King&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6962&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-05-18 14:45:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:13,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sarah Jones&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6155&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-05-21 09:30:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:31,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Kimberly Lewis&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-2049&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-05-28 10:15:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:199,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mark Lopez&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6994&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-09 16:45:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:59,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Joshua Wilson&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-5325&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-13 14:30:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:171,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Andrew Moore&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-5891&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-17 10:30:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:39,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Richard Gonzalez&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-7912&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-21 10:30:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:103,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mary Harris&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-7624&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-22 08:45:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:107,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Anthony Lee&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6529&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-24 12:15:00&#92;&quot;}]&quot;' data-total-rows='13' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;patient_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;phone&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;last_completed_at&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "31921295061ccee2b2a5196dbbbde3fc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">There are 13 patients who have not been seen in over 90 days and currently have no upcoming appointments booked, led by Charles Nguyen and Paul King, who were both last seen on May 18, 2026</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "3a99fdc2c4a9b4abd52d5ee35b784efd",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"whats-the-revenue-cost-and-margin-for-each-treatment-including-ones-never-given\">What's the revenue, cost, and margin for each treatment \u2014 including ones never given?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "3f557d0efc6c91cddad297ee2519f534",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Vxnm-0' random-id='b348c3ff-854a-52bc-cef2-9fc59bd52e08'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;treatment_id&#92;&quot;:8,&#92;&quot;name&#92;&quot;:&#92;&quot;Dry Needling&#92;&quot;,&#92;&quot;times_given&#92;&quot;:499,&#92;&quot;revenue&#92;&quot;:&#92;&quot;37490.07&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;12475.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;25015.07&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:2,&#92;&quot;name&#92;&quot;:&#92;&quot;Therapeutic Exercise&#92;&quot;,&#92;&quot;times_given&#92;&quot;:539,&#92;&quot;revenue&#92;&quot;:&#92;&quot;32351.95&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;8085.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;24266.95&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:1,&#92;&quot;name&#92;&quot;:&#92;&quot;Manual Therapy&#92;&quot;,&#92;&quot;times_given&#92;&quot;:493,&#92;&quot;revenue&#92;&quot;:&#92;&quot;32118.89&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;9860.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;22258.89&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:3,&#92;&quot;name&#92;&quot;:&#92;&quot;Ultrasound Therapy&#92;&quot;,&#92;&quot;times_given&#92;&quot;:655,&#92;&quot;revenue&#92;&quot;:&#92;&quot;26235.95&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;6550.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;19685.95&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:5,&#92;&quot;name&#92;&quot;:&#92;&quot;Balance Training&#92;&quot;,&#92;&quot;times_given&#92;&quot;:524,&#92;&quot;revenue&#92;&quot;:&#92;&quot;28768.10&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;9432.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;19336.10&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:4,&#92;&quot;name&#92;&quot;:&#92;&quot;Gait Training&#92;&quot;,&#92;&quot;times_given&#92;&quot;:485,&#92;&quot;revenue&#92;&quot;:&#92;&quot;26715.46&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;8730.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;17985.46&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:6,&#92;&quot;name&#92;&quot;:&#92;&quot;Electrical Stimulation&#92;&quot;,&#92;&quot;times_given&#92;&quot;:631,&#92;&quot;revenue&#92;&quot;:&#92;&quot;22126.85&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;5048.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;17078.85&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:7,&#92;&quot;name&#92;&quot;:&#92;&quot;Hot/Cold Pack Therapy&#92;&quot;,&#92;&quot;times_given&#92;&quot;:644,&#92;&quot;revenue&#92;&quot;:&#92;&quot;12891.99&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;3220.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;9671.99&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:9,&#92;&quot;name&#92;&quot;:&#92;&quot;Post-Surgical Rehab&#92;&quot;,&#92;&quot;times_given&#92;&quot;:0,&#92;&quot;revenue&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;0.00&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:10,&#92;&quot;name&#92;&quot;:&#92;&quot;Sports Injury Rehab&#92;&quot;,&#92;&quot;times_given&#92;&quot;:0,&#92;&quot;revenue&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;0.00&#92;&quot;}]&quot;' data-total-rows='10' data-total-columns='6' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;treatment_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;times_given&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;total_cost&quot;,[&quot;number&quot;,&quot;decimal[27,2]&quot;]],[&quot;margin&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "WXKj",
+      "code_hash": "63463c852836e209412bd5ea5e5992d9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Dry Needling generated the highest profit margin at <marimo-tex class=\"arithmatex\">||(25,015.07 (||)</marimo-tex>37,490.07 revenue minus $12,475.00 cost across 499 sessions), while Post-Surgical Rehab and Sports Injury Rehab have never been given and stand at $0.00 across revenue, cost, and margin.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "dd2fdd4e745c8483a1f3d47bf00fb161",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-referred-patients-have-never-had-an-appointment\">Which referred patients have never had an appointment?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "4cb451ebeb0f2f15d529d1372470a01e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ulZA-0' random-id='433ca7b3-3e05-e63b-66f2-d5371d7f6a0e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;patient_id&#92;&quot;:1,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mary Scott&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:9,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sandra White&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:33,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;John Brown&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:44,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Anthony Taylor&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:57,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Emily Martin&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:74,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Michael Hill&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:96,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sarah Perez&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:124,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mary Young&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:150,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Elizabeth Moore&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:181,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Nancy Wright&#92;&quot;}]&quot;' data-total-rows='20' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;patient_name&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": "f1505a09b7a384f8589fa21ccc325520",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">There are 20 referred patients who have never had an appointment, starting with Mary Scott (patient_id 1), Sandra White (patient_id 9), and John Brown (patient_id 33)</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "b1c25ed3253cddc5a28192f70745b4f0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-many-referrals-and-appointments-does-each-patient-have-verified-against-counting-each-table-on-its-own\">How many referrals and appointments does each patient have, verified against counting each table on its own?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": "e202c41ba4043dd1c9f4c3f50489b083",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ZBYS-0' random-id='ffb9660d-2538-587b-bc66-f58dedd6ee7c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;raw_row_count&#92;&quot;:3220}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;raw_row_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "aLJB",
+      "code_hash": "73a8f0cda44a90da4614707507c9db01",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='aLJB-0' random-id='48eaa7f5-59f2-aa76-05c7-8189c270304c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;patient_id&#92;&quot;:1,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mary Scott&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:1,&#92;&quot;appointment_count&#92;&quot;:0},{&#92;&quot;patient_id&#92;&quot;:2,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mark Anderson&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:15},{&#92;&quot;patient_id&#92;&quot;:3,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;David Ramirez&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:11},{&#92;&quot;patient_id&#92;&quot;:4,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Nancy Miller&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:14},{&#92;&quot;patient_id&#92;&quot;:5,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Matthew Hill&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:13},{&#92;&quot;patient_id&#92;&quot;:6,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Linda Harris&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:13},{&#92;&quot;patient_id&#92;&quot;:7,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;George Gonzalez&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:14},{&#92;&quot;patient_id&#92;&quot;:8,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Charles Garcia&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:1,&#92;&quot;appointment_count&#92;&quot;:11},{&#92;&quot;patient_id&#92;&quot;:9,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sandra White&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:1,&#92;&quot;appointment_count&#92;&quot;:0},{&#92;&quot;patient_id&#92;&quot;:10,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sarah Jones&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:1,&#92;&quot;appointment_count&#92;&quot;:8}]&quot;' data-total-rows='300' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;patient_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;referral_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;appointment_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nHfw",
+      "code_hash": "2fb6cd8c3623da5d6127bf4859486018",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='nHfw-0' random-id='86596604-d8bf-91a1-b01e-9413449e1888'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[]&quot;' data-total-rows='0' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;joined_referral_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;standalone_referral_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;joined_appointment_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;standalone_appointment_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xXTn",
+      "code_hash": "ea4e3618479acaa200383f8a1884c2b3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"which-completed-appointments-have-more-treatment-minutes-charged-than-their-scheduled-length\">Which completed appointments have more treatment minutes charged than their scheduled length?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AjVT",
+      "code_hash": "59170c61432d2dc8749f550549273bb8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='AjVT-0' random-id='95412d24-20c5-a180-2f8d-30fcf15f4cf5'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;appointment_id&#92;&quot;:1,&#92;&quot;length_minutes&#92;&quot;:30,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;50&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2,&#92;&quot;length_minutes&#92;&quot;:30,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;50&#92;&quot;}]&quot;' data-total-rows='2' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;appointment_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;length_minutes&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;total_minutes_spent&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bvlA",
+      "code_hash": "aeb9118cc40611be08bc27c96bbeee40",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"are-any-therapists-double-booked-with-overlapping-appointments-even-when-they-dont-start-at-the-exact-same-time\">Are any therapists double-booked with overlapping appointments, even when they don't start at the exact same time?</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qNTj",
+      "code_hash": "82a2228877f5bd4db497b14265a6910e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='qNTj-0' random-id='842416d1-f733-04b4-9402-5a5749e88d14'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;appointment_1&#92;&quot;:2363,&#92;&quot;appointment_2&#92;&quot;:2464,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2025-11-12 14:15:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2025-11-12 15:15:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2025-11-12 14:30:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:543,&#92;&quot;appointment_2&#92;&quot;:2498,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2025-12-05 09:45:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2025-12-05 10:45:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2025-12-05 10:15:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:451,&#92;&quot;appointment_2&#92;&quot;:1930,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2025-12-29 11:45:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2025-12-29 12:45:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2025-12-29 12:15:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1221,&#92;&quot;appointment_2&#92;&quot;:1837,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-01-19 12:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-01-19 13:30:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-01-19 12:45:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:2066,&#92;&quot;appointment_2&#92;&quot;:2129,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-02-20 13:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-02-20 14:30:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-02-20 13:45:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1166,&#92;&quot;appointment_2&#92;&quot;:1913,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-03-10 12:15:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-03-10 13:15:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-03-10 12:45:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1435,&#92;&quot;appointment_2&#92;&quot;:1860,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-03-17 14:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-03-17 15:30:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-03-17 15:00:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1254,&#92;&quot;appointment_2&#92;&quot;:2712,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-03-23 12:00:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-03-23 13:00:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-03-23 12:30:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1343,&#92;&quot;appointment_2&#92;&quot;:2462,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-04-01 08:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-04-01 09:30:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-04-01 08:45:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:67,&#92;&quot;appointment_2&#92;&quot;:1355,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-05-01 14:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-05-01 15:15:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-05-01 14:45:00&#92;&quot;}]&quot;' data-total-rows='177' data-total-columns='6' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;appointment_1&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;appointment_2&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;therapist_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;start_1&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;end_1&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;start_2&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RgNU",
+      "code_hash": "39f32af8446eacc2156f025384ce1832",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">There are 177 overlapping appointment pairs across therapists that do not start at the exact same time, illustrating the exact schema limitation noted in the design choices: a standard UNIQUE constraint only blocks identical start-time duplicates and cannot prevent true time-range overlaps.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "saKl",
+      "code_hash": "3148948053489f46440466d7300d82de",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"how-i-know-these-numbers-are-right\">How I Know These Numbers Are Right</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "XGti",
+      "code_hash": "3d68d07e83cbc4e1db7f1a8da7a8ee31",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">To verify the accuracy of the query results, I cross-checked two separate answers using independent methods:</span>\n<ol>\n<li><strong>Question 4 (<code>times_given</code> vs. standalone <code>appointment_treatments</code> row count):</strong> Summing the <code>times_given</code> column across all 10 treatments in <code>question_4</code> equals <strong>4,470</strong> (<marimo-tex class=\"arithmatex\">||(499 + 539 + 493 + 655 + 524 + 485 + 631 + 644 + 0 + 0||)</marimo-tex>), which matches a direct <code>SELECT COUNT(*) FROM appointment_treatments</code> query on the raw table\u2014confirming the <code>LEFT JOIN</code> neither dropped treatments nor inflated counts.</li>\n<li><strong>Question 6 (<code>appointment_count</code> and <code>referral_count</code> vs. standalone table counts):</strong> Summing <code>appointment_count</code> across all 300 patients in <code>question_6</code> equals <strong>3,200</strong>, and summing <code>referral_count</code> equals <strong>113</strong> (matching <code>question_6_check</code>, which returned 0 mismatches against standalone <code>GROUP BY</code> counts on <code>appointments</code> and <code>referrals</code>). This confirms that <code>COUNT(DISTINCT ...)</code> prevented any fan-out double-counting across the three-table join.</li>\n</ol></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZpgM",
+      "code_hash": "95f0f83e09dd740f83fa37019a665ad5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[4470, 4470]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "EyVc",
+      "code_hash": "ffc96c123b023abd409f7bb8d1f2ea13",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[113, 3200]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MnFW",
+      "code_hash": "49374c0d4e5ee43fd975447ec4e211ec",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"working-with-the-agent\">Working with the Agent</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Gavz",
+      "code_hash": "14f43bc77bb20acad5118afdb32e1b6c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">When building the dataset in <code>make_data.py</code>, the AI originally generated treatment durations (<code>minutes_spent</code>) in <code>appointment_treatments</code> without checking them against each appointment's scheduled <code>length_minutes</code>. When I ran <strong>Question 7</strong> (<code>question_7</code> cell) to find completed appointments where charged treatment minutes exceeded the scheduled length, the query returned <strong>1,039 rows</strong> instead of the <strong>2 intentional edge cases</strong> designed into the dataset. I caught the discrepancy, had the agent update <code>make_data.py</code> to cap generated <code>minutes_spent</code> within the appointment's scheduled length (except for the 2 deliberate test cases), rebuilt <code>database.duckdb</code>, and re-ran <code>question_7</code> to verify that it returned <strong>exactly 2 rows</strong> (<code>appointment_id</code> 1 and 2, each with 50 minutes charged on a 30-minute appointment).</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NmYE",
+      "code_hash": "e97b1bbe786ddcbea6b61bc065d61f2b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"reading-it-back\">Reading it Back</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "JPNH",
+      "code_hash": "25a5069d568d4cfb4bc8411b6e416d0b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">For this exercise, I selected <strong>Question 6</strong> (\"How many referrals and appointments does each patient have, verified against counting each table on its own?\"). </span>\n<ul>\n<li><strong>Prediction:</strong> I predicted a raw row count of <strong>3,220 rows</strong> before grouping. My reasoning was that using a <code>LEFT JOIN</code> from <code>patients</code> to <code>referrals</code> and then to <code>appointments</code> preserves all 300 patients in the dataset. Because every patient in this database has at most 1 referral (<marimo-tex class=\"arithmatex\">||(R||)</marimo-tex> is either 0 or 1), there is no fan-out multiplication blowing up the row count (<marimo-tex class=\"arithmatex\">||(1 \\times A = A||)</marimo-tex>). Specifically, all 3,200 appointments produce exactly 1 row each (3,200 rows total), and the 20 patients with zero appointments (who each have 1 referral) are kept in the dataset via the <code>LEFT JOIN</code> with <code>NULL</code> appointment values, adding 20 rows (<marimo-tex class=\"arithmatex\">||(3,200 + 20 = 3,220||)</marimo-tex>).</li>\n<li><strong>Verification:</strong> When I ran the raw join without grouping (<code>SELECT COUNT(*) FROM patients LEFT JOIN referrals ON ... LEFT JOIN appointments ON ...</code>), it returned <strong>exactly 3,220 rows</strong>, confirming my prediction was spot on.</li>\n<li><strong>Meaning of One Row:</strong> One row in this raw pre-grouped result represents a single patient paired with either one of their appointments (along with their single referral record if present, or <code>NULL</code> if none) or, for patients with zero appointments, a single row representing their referral record paired with <code>NULL</code> appointment fields.</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "kVGs",
+      "code_hash": "c7c38ef109903d68e3f2491f199b4c11",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"going-further-therapist-revenue-visualization\">Going Further: Therapist Revenue Visualization</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iUMq",
+      "code_hash": "08bf7a0b9dab12d7fe3ff99e0be9d808",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">To make last month's therapist performance easier to compare visually, I built an interactive bar chart of completed-appointment revenue from <strong>Question 1</strong> with both axes titled and formatted tooltips. The chart highlights how Jessica Anderson (<marimo-tex class=\"arithmatex\">||(3,466.71) and Joseph Allen (||)</marimo-tex>3,237.93) led the clinic, while Linda Johnson ($2,376.35) trailed the group.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "hCUi",
+      "code_hash": "28063b3424e21bdbe463cfd002bcdb6c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "cxnp",
+      "code_hash": "6c809d7d00b1663e488edd2618256431",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "VlKv",
+      "code_hash": "2c9846fe6913135a2cd74458f3c30b52",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"time-spent\">Time Spent</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZBHn",
+      "code_hash": "a2c0b5d7a46ad242855defa8aeb1c193",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">This took a about 5-6 hours of work</span></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

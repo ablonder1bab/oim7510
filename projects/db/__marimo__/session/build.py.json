@@ -77,7 +77,7 @@
       "console": []
     },
     {
-      "id": "eLxe",
+      "id": "Xref",
       "code_hash": "d0aee121648ac328d023e8148a9df96d",
       "outputs": [
         {
@@ -90,20 +90,20 @@
       "console": []
     },
     {
-      "id": "EvDe",
+      "id": "SFPL",
       "code_hash": "a70fb251ed1a102fad0c5e471bce420b",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='EvDe-0' random-id='5a399449-de09-b6d1-5f3a-4d2efbd13a2f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;table_name&#92;&quot;:&#92;&quot;therapists&#92;&quot;,&#92;&quot;row_count&#92;&quot;:6},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;patients&#92;&quot;,&#92;&quot;row_count&#92;&quot;:300},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;referrals&#92;&quot;,&#92;&quot;row_count&#92;&quot;:113},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;treatments&#92;&quot;,&#92;&quot;row_count&#92;&quot;:10},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;appointments&#92;&quot;,&#92;&quot;row_count&#92;&quot;:3200},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;appointment_treatments&#92;&quot;,&#92;&quot;row_count&#92;&quot;:4739}]&quot;' data-total-rows='6' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;table_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;row_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='SFPL-0' random-id='506a20da-49bf-b906-7817-f1c77d97b113'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;table_name&#92;&quot;:&#92;&quot;therapists&#92;&quot;,&#92;&quot;row_count&#92;&quot;:6},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;patients&#92;&quot;,&#92;&quot;row_count&#92;&quot;:300},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;referrals&#92;&quot;,&#92;&quot;row_count&#92;&quot;:113},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;treatments&#92;&quot;,&#92;&quot;row_count&#92;&quot;:10},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;appointments&#92;&quot;,&#92;&quot;row_count&#92;&quot;:3200},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;appointment_treatments&#92;&quot;,&#92;&quot;row_count&#92;&quot;:4470}]&quot;' data-total-rows='6' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;table_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;row_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "pDnP",
+      "id": "BYtC",
       "code_hash": "af6cb6bf6cf303f9025bce9c7544598b",
       "outputs": [
         {
@@ -116,7 +116,7 @@
       "console": []
     },
     {
-      "id": "IaPd",
+      "id": "RGSE",
       "code_hash": "66e87739481d7b1f54c0a4fe53ed787d",
       "outputs": [
         {
@@ -129,7 +129,7 @@
       "console": []
     },
     {
-      "id": "YUFS",
+      "id": "Kclp",
       "code_hash": "b6d0759b56f6e7ba0a619cf8ed5914da",
       "outputs": [
         {
@@ -142,20 +142,20 @@
       "console": []
     },
     {
-      "id": "oRiD",
+      "id": "emfo",
       "code_hash": "b367c0db29319f5617757547d18adce7",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='oRiD-0' random-id='288af704-0fc7-a863-90fd-d154ed10f5d7'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Post-Surgical Rehab&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Sports Injury Rehab&#92;&quot;}]&quot;' data-total-rows='2' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='emfo-0' random-id='f9f83445-0925-ede8-4eb4-06dce2390e67'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Post-Surgical Rehab&#92;&quot;},{&#92;&quot;name&#92;&quot;:&#92;&quot;Sports Injury Rehab&#92;&quot;}]&quot;' data-total-rows='2' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "rxNQ",
+      "id": "Hstk",
       "code_hash": "d1c42f6ee1c2f9634f55ee220d3e4471",
       "outputs": [
         {
@@ -168,13 +168,13 @@
       "console": []
     },
     {
-      "id": "ZyAC",
+      "id": "nWHF",
       "code_hash": "3302d4648a6401f87be496d86830c517",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='ZyAC-0' random-id='24e8c51f-3055-81ad-ea8f-9a830f6929ad'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;appointment_id&#92;&quot;:3033,&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;patient_id&#92;&quot;:129,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 16:45:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:3103,&#92;&quot;therapist_id&#92;&quot;:6,&#92;&quot;patient_id&#92;&quot;:113,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 16:15:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2981,&#92;&quot;therapist_id&#92;&quot;:5,&#92;&quot;patient_id&#92;&quot;:146,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 16:15:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2983,&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;patient_id&#92;&quot;:18,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 16:00:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:3137,&#92;&quot;therapist_id&#92;&quot;:6,&#92;&quot;patient_id&#92;&quot;:191,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 15:45:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2998,&#92;&quot;therapist_id&#92;&quot;:3,&#92;&quot;patient_id&#92;&quot;:165,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 15:30:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:3184,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;patient_id&#92;&quot;:297,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 14:45:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2924,&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;patient_id&#92;&quot;:72,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 14:30:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:3010,&#92;&quot;therapist_id&#92;&quot;:4,&#92;&quot;patient_id&#92;&quot;:135,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 14:15:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2812,&#92;&quot;therapist_id&#92;&quot;:3,&#92;&quot;patient_id&#92;&quot;:210,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 14:15:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;}]&quot;' data-total-rows='10' data-total-columns='7' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;appointment_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;therapist_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;start_datetime&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;status&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;total_charged&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;total_minutes_spent&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='nWHF-0' random-id='67fa2b20-64ba-e754-a1ed-ce76c5ad8fc1'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;appointment_id&#92;&quot;:3033,&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;patient_id&#92;&quot;:129,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 16:45:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:3103,&#92;&quot;therapist_id&#92;&quot;:6,&#92;&quot;patient_id&#92;&quot;:113,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 16:15:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2981,&#92;&quot;therapist_id&#92;&quot;:5,&#92;&quot;patient_id&#92;&quot;:146,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 16:15:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2983,&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;patient_id&#92;&quot;:18,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 16:00:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:3137,&#92;&quot;therapist_id&#92;&quot;:6,&#92;&quot;patient_id&#92;&quot;:191,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 15:45:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2998,&#92;&quot;therapist_id&#92;&quot;:3,&#92;&quot;patient_id&#92;&quot;:165,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 15:30:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:3184,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;patient_id&#92;&quot;:297,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 14:45:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2924,&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;patient_id&#92;&quot;:72,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 14:30:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2812,&#92;&quot;therapist_id&#92;&quot;:3,&#92;&quot;patient_id&#92;&quot;:210,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 14:15:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:3010,&#92;&quot;therapist_id&#92;&quot;:4,&#92;&quot;patient_id&#92;&quot;:135,&#92;&quot;start_datetime&#92;&quot;:&#92;&quot;2026-11-27 14:15:00&#92;&quot;,&#92;&quot;status&#92;&quot;:&#92;&quot;booked&#92;&quot;,&#92;&quot;total_charged&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;0&#92;&quot;}]&quot;' data-total-rows='10' data-total-columns='7' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;appointment_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;therapist_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;start_datetime&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;status&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;total_charged&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;total_minutes_spent&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
