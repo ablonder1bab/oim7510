@@ -531,7 +531,7 @@ def _(mo, os, pl):
             return pl.DataFrame(_cursor.fetchall(), schema=_columns, orient="row")
 
     ask_server("SELECT TOP 5 SalesOrderID, OrderDate, Freight FROM Sales.SalesOrderHeader ORDER BY SalesOrderID")
-    return
+    return (ask_server,)
 
 
 @app.cell(hide_code=True)
@@ -555,6 +555,65 @@ def _(mo):
 
     **Going further.** Answer one question of your own about AdventureWorks that needs three tables, and check it against a total you can get from one of them.
     """)
+    return
+
+
+@app.cell
+def _(ask_server):
+    part_e_1 = ask_server("""
+        SELECT
+            (SELECT COUNT(*) FROM Sales.SalesOrderHeader) AS headers,
+            (SELECT COUNT(*) FROM Sales.SalesOrderDetail) AS details,
+            (SELECT COUNT(*)
+             FROM Sales.SalesOrderHeader AS h
+             JOIN Sales.SalesOrderDetail AS d ON d.SalesOrderID = h.SalesOrderID) AS joined
+    """)
+    part_e_1
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    Every row in sales.salesorderdetail belongs to one order in sales. salesorderheader. Joining them attaches the matching order header info to each line item without duplicating or dropping rows to the joined results has the same number of rows
+    """)
+    return
+
+
+@app.cell
+def _(ask_server):
+    part_e_2 = ask_server("""
+        SELECT
+            (SELECT SUM(Freight) FROM Sales.SalesOrderHeader) AS total_freight,
+            (SELECT SUM(h.Freight)
+             FROM Sales.SalesOrderHeader AS h
+             JOIN Sales.SalesOrderDetail AS d ON d.SalesOrderID = h.SalesOrderID) AS total_freight_after_join
+    """)
+    part_e_2
+    return
+
+
+@app.cell
+def _(ask_server):
+    part_e_3_customers = ask_server("""
+        SELECT COUNT(*) AS customers_without_orders
+        FROM Sales.Customer AS c
+        LEFT JOIN Sales.SalesOrderHeader AS h ON h.CustomerID = c.CustomerID
+        WHERE h.SalesOrderID IS NULL
+    """)
+    part_e_3_customers
+    return
+
+
+@app.cell
+def _(ask_server):
+    part_e_3_products = ask_server("""
+        SELECT COUNT(*) AS products_never_sold
+        FROM Production.Product AS p
+        LEFT JOIN Sales.SalesOrderDetail AS d ON d.ProductID = p.ProductID
+        WHERE d.SalesOrderDetailID IS NULL
+    """)
+    part_e_3_products
     return
 
 

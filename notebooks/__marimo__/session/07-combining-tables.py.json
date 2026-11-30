@@ -554,7 +554,14 @@
     {
       "id": "yCnT",
       "code_hash": "5eca7e34c31653e170bf0f33223b3f1b",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='yCnT-0' random-id='15e818bf-0827-6ea4-bee9-7b243402616b'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;SalesOrderID&#92;&quot;:43659,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;616.0984&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43660,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;38.8276&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43661,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;985.5530&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43662,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;867.2389&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43663,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;12.5838&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;SalesOrderID&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;OrderDate&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;Freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -578,6 +585,71 @@
           "type": "data",
           "data": {
             "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"e-adventureworks-on-the-server\">\u270f\ufe0f E \u00b7 AdventureWorks on the Server</h2>\n<span class=\"paragraph\">Use <code>ask_server</code>, and write T-SQL.</span>\n<ol>\n<li>Count the rows of <code>Sales.SalesOrderHeader</code>, of <code>Sales.SalesOrderDetail</code>, and of the two joined on <code>SalesOrderID</code>. Explain in a markdown cell why the join has exactly as many rows as one of them. <em>Check yourself: 31,465, 121,317 and 121,317.</em></li>\n<li>Compute the total <code>Freight</code> in <code>Sales.SalesOrderHeader</code>, and the same total after the join. <em>Check yourself: 3,183,430.25, and 78,690,398.20 after the join.</em></li>\n<li>Find the customers in <code>Sales.Customer</code> who never placed an order, and the products in <code>Production.Product</code> that never sold. <em>Check yourself: 701 customers and 238 products.</em></li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Answer one question of your own about AdventureWorks that needs three tables, and check it against a total you can get from one of them.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "EzjX",
+      "code_hash": "5402ee6c614bf48a1d86c47048fb87ac",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='EzjX-0' random-id='a6fcb03a-f9f3-beb5-291b-264711b4fcc6'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;headers&#92;&quot;:31465,&#92;&quot;details&#92;&quot;:121317,&#92;&quot;joined&#92;&quot;:121317}]&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;headers&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;details&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;joined&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wrZU",
+      "code_hash": "a7d62f3fc42c8e5aa1468a92267eaed4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Every row in sales.salesorderdetail belongs to one order in sales. salesorderheader. Joining them attaches the matching order header info to each line item without duplicating or dropping rows to the joined results has the same number of rows</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnqj",
+      "code_hash": "67ce5961e32832f13a628822dc9ae9c5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='qnqj-0' random-id='bb2f210e-aafa-a3e3-1948-c4eb215230d4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;total_freight&#92;&quot;:&#92;&quot;3183430.2518&#92;&quot;,&#92;&quot;total_freight_after_join&#92;&quot;:&#92;&quot;78690398.2031&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;total_freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]],[&quot;total_freight_after_join&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "tYmb",
+      "code_hash": "39d0a816e339f63965b25dd1c314969d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='tYmb-0' random-id='e5522cb6-f008-34d7-d39c-be9e0eab4d9f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;customers_without_orders&#92;&quot;:701}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;customers_without_orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "QBwY",
+      "code_hash": "ff256da50d7599013a11038401cb07f8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='QBwY-0' random-id='6372cc98-4a5e-a465-508c-a6c3b82e3436'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;products_never_sold&#92;&quot;:238}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;products_never_sold&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
