@@ -8,79 +8,37 @@
     {
       "id": "Hbol",
       "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "MJUe",
       "code_hash": "c12abda13575876c0fd7d0bf1b454c59",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "vblA",
       "code_hash": "48f9ce6933b2bd65fba06745776b6bb9",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "bkHC",
       "code_hash": "decbf9ca5b6fc491be3c8c009fd8d372",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "lEQa",
       "code_hash": "05c7196ca6ab8e557b0c78302945dd29",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "PKri",
       "code_hash": "e32e25d75df888a37e1a5f5e0865e1fa",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -125,14 +83,7 @@
     {
       "id": "RGSE",
       "code_hash": "83e47d4d13b5a097c07bb7f39ab7f751",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='RGSE-0' random-id='a4500d39-a716-bfbf-538d-89f918d300a6'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Linda Johnson&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:24,&#92;&quot;revenue&#92;&quot;:&#92;&quot;2376.35&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Jessica Anderson&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:40,&#92;&quot;revenue&#92;&quot;:&#92;&quot;3466.71&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:3,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Michael Wright&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:34,&#92;&quot;revenue&#92;&quot;:&#92;&quot;3132.94&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:4,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Donna Ramirez&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:27,&#92;&quot;revenue&#92;&quot;:&#92;&quot;2852.00&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:5,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Mary Garcia&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:32,&#92;&quot;revenue&#92;&quot;:&#92;&quot;2775.18&#92;&quot;},{&#92;&quot;therapist_id&#92;&quot;:6,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Joseph Allen&#92;&quot;,&#92;&quot;completed_appointments&#92;&quot;:38,&#92;&quot;revenue&#92;&quot;:&#92;&quot;3237.93&#92;&quot;}]&quot;' data-total-rows='6' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;therapist_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;therapist_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;completed_appointments&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -164,27 +115,13 @@
     {
       "id": "Hstk",
       "code_hash": "825b77e3549c4a29537f36fc53180f0f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='Hstk-0' random-id='62ad1aa0-01b2-c64e-c817-78a4a92566c4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Linda Johnson&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:83,&#92;&quot;completed_or_no_show&#92;&quot;:476,&#92;&quot;no_show_rate&#92;&quot;:0.174},{&#92;&quot;therapist_id&#92;&quot;:2,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Jessica Anderson&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:73,&#92;&quot;completed_or_no_show&#92;&quot;:463,&#92;&quot;no_show_rate&#92;&quot;:0.158},{&#92;&quot;therapist_id&#92;&quot;:3,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Michael Wright&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:58,&#92;&quot;completed_or_no_show&#92;&quot;:434,&#92;&quot;no_show_rate&#92;&quot;:0.134},{&#92;&quot;therapist_id&#92;&quot;:4,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Donna Ramirez&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:63,&#92;&quot;completed_or_no_show&#92;&quot;:472,&#92;&quot;no_show_rate&#92;&quot;:0.133},{&#92;&quot;therapist_id&#92;&quot;:5,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Mary Garcia&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:77,&#92;&quot;completed_or_no_show&#92;&quot;:474,&#92;&quot;no_show_rate&#92;&quot;:0.162},{&#92;&quot;therapist_id&#92;&quot;:6,&#92;&quot;therapist_name&#92;&quot;:&#92;&quot;Joseph Allen&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:68,&#92;&quot;completed_or_no_show&#92;&quot;:481,&#92;&quot;no_show_rate&#92;&quot;:0.141}]&quot;' data-total-rows='6' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;therapist_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;therapist_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;no_shows&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;completed_or_no_show&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;no_show_rate&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "nWHF",
       "code_hash": "e123cebe8ec9bbe257acfe7c21b2a1f7",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='nWHF-0' random-id='8ae536cb-f375-066b-2f91-d0d898f1c684'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Monday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:84,&#92;&quot;completed_or_no_show&#92;&quot;:556,&#92;&quot;no_show_rate&#92;&quot;:0.151},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Tuesday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:72,&#92;&quot;completed_or_no_show&#92;&quot;:534,&#92;&quot;no_show_rate&#92;&quot;:0.135},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Wednesday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:76,&#92;&quot;completed_or_no_show&#92;&quot;:556,&#92;&quot;no_show_rate&#92;&quot;:0.137},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Thursday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:99,&#92;&quot;completed_or_no_show&#92;&quot;:568,&#92;&quot;no_show_rate&#92;&quot;:0.174},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Friday&#92;&quot;,&#92;&quot;no_shows&#92;&quot;:91,&#92;&quot;completed_or_no_show&#92;&quot;:586,&#92;&quot;no_show_rate&#92;&quot;:0.155}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;day_of_week&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;no_shows&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;completed_or_no_show&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;no_show_rate&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -216,14 +153,7 @@
     {
       "id": "ROlb",
       "code_hash": "f817a17a17cf565f4575f96dd442d1b2",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='ROlb-0' random-id='85256cc6-b3d9-3e8d-3538-6ffeda169418'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;patient_id&#92;&quot;:249,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Charles Nguyen&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6053&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-05-18 10:15:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:274,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Paul King&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6962&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-05-18 14:45:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:13,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sarah Jones&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6155&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-05-21 09:30:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:31,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Kimberly Lewis&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-2049&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-05-28 10:15:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:199,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mark Lopez&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6994&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-09 16:45:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:59,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Joshua Wilson&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-5325&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-13 14:30:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:171,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Andrew Moore&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-5891&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-17 10:30:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:39,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Richard Gonzalez&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-7912&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-21 10:30:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:103,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mary Harris&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-7624&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-22 08:45:00&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:107,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Anthony Lee&#92;&quot;,&#92;&quot;phone&#92;&quot;:&#92;&quot;617-555-6529&#92;&quot;,&#92;&quot;last_completed_at&#92;&quot;:&#92;&quot;2026-07-24 12:15:00&#92;&quot;}]&quot;' data-total-rows='13' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;patient_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;phone&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;last_completed_at&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -255,18 +185,11 @@
     {
       "id": "Vxnm",
       "code_hash": "3f557d0efc6c91cddad297ee2519f534",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='Vxnm-0' random-id='b348c3ff-854a-52bc-cef2-9fc59bd52e08'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;treatment_id&#92;&quot;:8,&#92;&quot;name&#92;&quot;:&#92;&quot;Dry Needling&#92;&quot;,&#92;&quot;times_given&#92;&quot;:499,&#92;&quot;revenue&#92;&quot;:&#92;&quot;37490.07&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;12475.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;25015.07&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:2,&#92;&quot;name&#92;&quot;:&#92;&quot;Therapeutic Exercise&#92;&quot;,&#92;&quot;times_given&#92;&quot;:539,&#92;&quot;revenue&#92;&quot;:&#92;&quot;32351.95&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;8085.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;24266.95&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:1,&#92;&quot;name&#92;&quot;:&#92;&quot;Manual Therapy&#92;&quot;,&#92;&quot;times_given&#92;&quot;:493,&#92;&quot;revenue&#92;&quot;:&#92;&quot;32118.89&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;9860.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;22258.89&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:3,&#92;&quot;name&#92;&quot;:&#92;&quot;Ultrasound Therapy&#92;&quot;,&#92;&quot;times_given&#92;&quot;:655,&#92;&quot;revenue&#92;&quot;:&#92;&quot;26235.95&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;6550.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;19685.95&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:5,&#92;&quot;name&#92;&quot;:&#92;&quot;Balance Training&#92;&quot;,&#92;&quot;times_given&#92;&quot;:524,&#92;&quot;revenue&#92;&quot;:&#92;&quot;28768.10&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;9432.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;19336.10&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:4,&#92;&quot;name&#92;&quot;:&#92;&quot;Gait Training&#92;&quot;,&#92;&quot;times_given&#92;&quot;:485,&#92;&quot;revenue&#92;&quot;:&#92;&quot;26715.46&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;8730.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;17985.46&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:6,&#92;&quot;name&#92;&quot;:&#92;&quot;Electrical Stimulation&#92;&quot;,&#92;&quot;times_given&#92;&quot;:631,&#92;&quot;revenue&#92;&quot;:&#92;&quot;22126.85&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;5048.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;17078.85&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:7,&#92;&quot;name&#92;&quot;:&#92;&quot;Hot/Cold Pack Therapy&#92;&quot;,&#92;&quot;times_given&#92;&quot;:644,&#92;&quot;revenue&#92;&quot;:&#92;&quot;12891.99&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;3220.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;9671.99&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:9,&#92;&quot;name&#92;&quot;:&#92;&quot;Post-Surgical Rehab&#92;&quot;,&#92;&quot;times_given&#92;&quot;:0,&#92;&quot;revenue&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;0.00&#92;&quot;},{&#92;&quot;treatment_id&#92;&quot;:10,&#92;&quot;name&#92;&quot;:&#92;&quot;Sports Injury Rehab&#92;&quot;,&#92;&quot;times_given&#92;&quot;:0,&#92;&quot;revenue&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;0.00&#92;&quot;}]&quot;' data-total-rows='10' data-total-columns='6' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;treatment_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;times_given&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;total_cost&quot;,[&quot;number&quot;,&quot;decimal[27,2]&quot;]],[&quot;margin&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "WXKj",
+      "id": "DnEU",
       "code_hash": "63463c852836e209412bd5ea5e5992d9",
       "outputs": [
         {
@@ -279,7 +202,7 @@
       "console": []
     },
     {
-      "id": "DnEU",
+      "id": "ulZA",
       "code_hash": "dd2fdd4e745c8483a1f3d47bf00fb161",
       "outputs": [
         {
@@ -292,20 +215,13 @@
       "console": []
     },
     {
-      "id": "ulZA",
+      "id": "ecfG",
       "code_hash": "4cb451ebeb0f2f15d529d1372470a01e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='ulZA-0' random-id='433ca7b3-3e05-e63b-66f2-d5371d7f6a0e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;patient_id&#92;&quot;:1,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mary Scott&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:9,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sandra White&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:33,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;John Brown&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:44,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Anthony Taylor&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:57,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Emily Martin&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:74,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Michael Hill&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:96,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sarah Perez&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:124,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mary Young&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:150,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Elizabeth Moore&#92;&quot;},{&#92;&quot;patient_id&#92;&quot;:181,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Nancy Wright&#92;&quot;}]&quot;' data-total-rows='20' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;patient_name&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "ecfG",
+      "id": "Pvdt",
       "code_hash": "f1505a09b7a384f8589fa21ccc325520",
       "outputs": [
         {
@@ -318,7 +234,7 @@
       "console": []
     },
     {
-      "id": "Pvdt",
+      "id": "ZBYS",
       "code_hash": "b1c25ed3253cddc5a28192f70745b4f0",
       "outputs": [
         {
@@ -331,46 +247,25 @@
       "console": []
     },
     {
-      "id": "ZBYS",
-      "code_hash": "e202c41ba4043dd1c9f4c3f50489b083",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='ZBYS-0' random-id='ffb9660d-2538-587b-bc66-f58dedd6ee7c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;raw_row_count&#92;&quot;:3220}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;raw_row_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
       "id": "aLJB",
-      "code_hash": "73a8f0cda44a90da4614707507c9db01",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='aLJB-0' random-id='48eaa7f5-59f2-aa76-05c7-8189c270304c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;patient_id&#92;&quot;:1,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mary Scott&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:1,&#92;&quot;appointment_count&#92;&quot;:0},{&#92;&quot;patient_id&#92;&quot;:2,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Mark Anderson&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:15},{&#92;&quot;patient_id&#92;&quot;:3,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;David Ramirez&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:11},{&#92;&quot;patient_id&#92;&quot;:4,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Nancy Miller&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:14},{&#92;&quot;patient_id&#92;&quot;:5,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Matthew Hill&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:13},{&#92;&quot;patient_id&#92;&quot;:6,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Linda Harris&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:13},{&#92;&quot;patient_id&#92;&quot;:7,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;George Gonzalez&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:0,&#92;&quot;appointment_count&#92;&quot;:14},{&#92;&quot;patient_id&#92;&quot;:8,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Charles Garcia&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:1,&#92;&quot;appointment_count&#92;&quot;:11},{&#92;&quot;patient_id&#92;&quot;:9,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sandra White&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:1,&#92;&quot;appointment_count&#92;&quot;:0},{&#92;&quot;patient_id&#92;&quot;:10,&#92;&quot;patient_name&#92;&quot;:&#92;&quot;Sarah Jones&#92;&quot;,&#92;&quot;referral_count&#92;&quot;:1,&#92;&quot;appointment_count&#92;&quot;:8}]&quot;' data-total-rows='300' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;patient_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;referral_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;appointment_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "code_hash": "e202c41ba4043dd1c9f4c3f50489b083",
+      "outputs": [],
       "console": []
     },
     {
       "id": "nHfw",
-      "code_hash": "2fb6cd8c3623da5d6127bf4859486018",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='nHfw-0' random-id='86596604-d8bf-91a1-b01e-9413449e1888'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[]&quot;' data-total-rows='0' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;patient_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;joined_referral_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;standalone_referral_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;joined_appointment_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;standalone_appointment_count&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "code_hash": "73a8f0cda44a90da4614707507c9db01",
+      "outputs": [],
       "console": []
     },
     {
       "id": "xXTn",
+      "code_hash": "2fb6cd8c3623da5d6127bf4859486018",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "AjVT",
       "code_hash": "ea4e3618479acaa200383f8a1884c2b3",
       "outputs": [
         {
@@ -383,20 +278,13 @@
       "console": []
     },
     {
-      "id": "AjVT",
+      "id": "pHFh",
       "code_hash": "59170c61432d2dc8749f550549273bb8",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='AjVT-0' random-id='95412d24-20c5-a180-2f8d-30fcf15f4cf5'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;appointment_id&#92;&quot;:1,&#92;&quot;length_minutes&#92;&quot;:30,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;50&#92;&quot;},{&#92;&quot;appointment_id&#92;&quot;:2,&#92;&quot;length_minutes&#92;&quot;:30,&#92;&quot;total_minutes_spent&#92;&quot;:&#92;&quot;50&#92;&quot;}]&quot;' data-total-rows='2' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;appointment_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;length_minutes&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;total_minutes_spent&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "bvlA",
+      "id": "NCOB",
       "code_hash": "aeb9118cc40611be08bc27c96bbeee40",
       "outputs": [
         {
@@ -409,20 +297,13 @@
       "console": []
     },
     {
-      "id": "qNTj",
+      "id": "aqbW",
       "code_hash": "82a2228877f5bd4db497b14265a6910e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='qNTj-0' random-id='842416d1-f733-04b4-9402-5a5749e88d14'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;appointment_1&#92;&quot;:2363,&#92;&quot;appointment_2&#92;&quot;:2464,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2025-11-12 14:15:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2025-11-12 15:15:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2025-11-12 14:30:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:543,&#92;&quot;appointment_2&#92;&quot;:2498,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2025-12-05 09:45:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2025-12-05 10:45:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2025-12-05 10:15:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:451,&#92;&quot;appointment_2&#92;&quot;:1930,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2025-12-29 11:45:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2025-12-29 12:45:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2025-12-29 12:15:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1221,&#92;&quot;appointment_2&#92;&quot;:1837,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-01-19 12:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-01-19 13:30:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-01-19 12:45:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:2066,&#92;&quot;appointment_2&#92;&quot;:2129,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-02-20 13:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-02-20 14:30:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-02-20 13:45:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1166,&#92;&quot;appointment_2&#92;&quot;:1913,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-03-10 12:15:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-03-10 13:15:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-03-10 12:45:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1435,&#92;&quot;appointment_2&#92;&quot;:1860,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-03-17 14:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-03-17 15:30:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-03-17 15:00:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1254,&#92;&quot;appointment_2&#92;&quot;:2712,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-03-23 12:00:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-03-23 13:00:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-03-23 12:30:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:1343,&#92;&quot;appointment_2&#92;&quot;:2462,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-04-01 08:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-04-01 09:30:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-04-01 08:45:00&#92;&quot;},{&#92;&quot;appointment_1&#92;&quot;:67,&#92;&quot;appointment_2&#92;&quot;:1355,&#92;&quot;therapist_id&#92;&quot;:1,&#92;&quot;start_1&#92;&quot;:&#92;&quot;2026-05-01 14:30:00&#92;&quot;,&#92;&quot;end_1&#92;&quot;:&#92;&quot;2026-05-01 15:15:00&#92;&quot;,&#92;&quot;start_2&#92;&quot;:&#92;&quot;2026-05-01 14:45:00&#92;&quot;}]&quot;' data-total-rows='177' data-total-columns='6' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;appointment_1&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;appointment_2&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;therapist_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;start_1&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;end_1&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;start_2&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "RgNU",
+      "id": "TRpd",
       "code_hash": "39f32af8446eacc2156f025384ce1832",
       "outputs": [
         {
@@ -435,7 +316,7 @@
       "console": []
     },
     {
-      "id": "saKl",
+      "id": "TXez",
       "code_hash": "3148948053489f46440466d7300d82de",
       "outputs": [
         {
@@ -448,7 +329,7 @@
       "console": []
     },
     {
-      "id": "XGti",
+      "id": "dNNg",
       "code_hash": "3d68d07e83cbc4e1db7f1a8da7a8ee31",
       "outputs": [
         {
@@ -461,33 +342,19 @@
       "console": []
     },
     {
-      "id": "ZpgM",
+      "id": "yCnT",
       "code_hash": "95f0f83e09dd740f83fa37019a665ad5",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[4470, 4470]"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "EyVc",
+      "id": "wlCL",
       "code_hash": "ffc96c123b023abd409f7bb8d1f2ea13",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[113, 3200]"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "MnFW",
+      "id": "kqZH",
       "code_hash": "49374c0d4e5ee43fd975447ec4e211ec",
       "outputs": [
         {
@@ -500,7 +367,7 @@
       "console": []
     },
     {
-      "id": "Gavz",
+      "id": "wAgl",
       "code_hash": "14f43bc77bb20acad5118afdb32e1b6c",
       "outputs": [
         {
@@ -513,7 +380,7 @@
       "console": []
     },
     {
-      "id": "NmYE",
+      "id": "rEll",
       "code_hash": "e97b1bbe786ddcbea6b61bc065d61f2b",
       "outputs": [
         {
@@ -526,20 +393,20 @@
       "console": []
     },
     {
-      "id": "JPNH",
-      "code_hash": "25a5069d568d4cfb4bc8411b6e416d0b",
+      "id": "dGlV",
+      "code_hash": "5a997e8cf43b623dd9ccbefc949f0673",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">For this exercise, I selected <strong>Question 6</strong> (\"How many referrals and appointments does each patient have, verified against counting each table on its own?\"). </span>\n<ul>\n<li><strong>Prediction:</strong> I predicted a raw row count of <strong>3,220 rows</strong> before grouping. My reasoning was that using a <code>LEFT JOIN</code> from <code>patients</code> to <code>referrals</code> and then to <code>appointments</code> preserves all 300 patients in the dataset. Because every patient in this database has at most 1 referral (<marimo-tex class=\"arithmatex\">||(R||)</marimo-tex> is either 0 or 1), there is no fan-out multiplication blowing up the row count (<marimo-tex class=\"arithmatex\">||(1 \\times A = A||)</marimo-tex>). Specifically, all 3,200 appointments produce exactly 1 row each (3,200 rows total), and the 20 patients with zero appointments (who each have 1 referral) are kept in the dataset via the <code>LEFT JOIN</code> with <code>NULL</code> appointment values, adding 20 rows (<marimo-tex class=\"arithmatex\">||(3,200 + 20 = 3,220||)</marimo-tex>).</li>\n<li><strong>Verification:</strong> When I ran the raw join without grouping (<code>SELECT COUNT(*) FROM patients LEFT JOIN referrals ON ... LEFT JOIN appointments ON ...</code>), it returned <strong>exactly 3,220 rows</strong>, confirming my prediction was spot on.</li>\n<li><strong>Meaning of One Row:</strong> One row in this raw pre-grouped result represents a single patient paired with either one of their appointments (along with their single referral record if present, or <code>NULL</code> if none) or, for patients with zero appointments, a single row representing their referral record paired with <code>NULL</code> appointment fields.</li>\n</ul></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">For this exercise, I selected <strong>Question 6</strong> (\"How many referrals and appointments does each patient have, verified against counting each table on its own?\").</span>\n<ul>\n<li><strong>Prediction:</strong> I predicted a raw row count of <strong>3,220 rows</strong> before grouping. My reasoning was that using a <code>LEFT JOIN</code> from <code>patients</code> to <code>referrals</code> and then to <code>appointments</code> preserves all 300 patients in the dataset. Because every patient in this database has at most 1 referral (<marimo-tex class=\"arithmatex\">||(R||)</marimo-tex> is either 0 or 1), there is no fan-out multiplication blowing up the row count (<marimo-tex class=\"arithmatex\">||(1 \\times A = A||)</marimo-tex>). Specifically, all 3,200 appointments produce exactly 1 row each (3,200 rows total), and the 20 patients with zero appointments (who each have 1 referral) are kept in the dataset via the <code>LEFT JOIN</code> with <code>NULL</code> appointment values, adding 20 rows (<marimo-tex class=\"arithmatex\">||(3,200 + 20 = 3,220||)</marimo-tex>).</li>\n<li><strong>Verification:</strong> When I ran the raw join without grouping (<code>SELECT COUNT(*) FROM patients LEFT JOIN referrals ON ... LEFT JOIN appointments ON ...</code>), it returned <strong>exactly 3,220 rows</strong>, confirming my prediction was spot on.</li>\n<li><strong>Meaning of One Row:</strong> One row in this raw pre-grouped result represents a single patient paired with either one of their appointments (along with their single referral record if present, or <code>NULL</code> if none) or, for patients with zero appointments, a single row representing their referral record paired with <code>NULL</code> appointment fields.</li>\n</ul></span>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "kVGs",
+      "id": "SdmI",
       "code_hash": "c7c38ef109903d68e3f2491f199b4c11",
       "outputs": [
         {
@@ -552,7 +419,7 @@
       "console": []
     },
     {
-      "id": "iUMq",
+      "id": "lgWD",
       "code_hash": "08bf7a0b9dab12d7fe3ff99e0be9d808",
       "outputs": [
         {
@@ -565,26 +432,19 @@
       "console": []
     },
     {
-      "id": "hCUi",
+      "id": "yOPj",
       "code_hash": "28063b3424e21bdbe463cfd002bcdb6c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "cxnp",
+      "id": "fwwy",
       "code_hash": "6c809d7d00b1663e488edd2618256431",
       "outputs": [],
       "console": []
     },
     {
-      "id": "VlKv",
+      "id": "LJZf",
       "code_hash": "2c9846fe6913135a2cd74458f3c30b52",
       "outputs": [
         {
@@ -597,7 +457,7 @@
       "console": []
     },
     {
-      "id": "ZBHn",
+      "id": "urSm",
       "code_hash": "a2c0b5d7a46ad242855defa8aeb1c193",
       "outputs": [
         {

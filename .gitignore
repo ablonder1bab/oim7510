@@ -186,3 +186,4 @@ cython_debug/
 #  Auto-generated notebook session/layout cache. Not Source.
 __ marimo__/
 *.duckdb*
+.env
