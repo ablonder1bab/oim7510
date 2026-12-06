@@ -1,0 +1,700 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.25.2",
+    "script_metadata_hash": "e98f67ea9246902b06c02f6b14d80026"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "c4cdda877dd6454750fcb42a4643e65c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "c9e1ffe007ad4ccd2a7e99c9b8b88dd0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"how-an-llm-and-an-agent-work\">How an LLM and an Agent Work</h1>\n<span class=\"paragraph\">In this notebook we look at how a model writes text, then build the AI step of a product one problem at a time. We start with a model that only counts letters in the names of the 351 Massachusetts towns, then train a small GPT on the same names. Then we send a sentence to a real model, turn its reply into values our code can use, check them, put them into a query safely, test the whole step, and give the model a tool.</span>\n<span class=\"paragraph\">Every cell is already written. In the exercises you change one line and run the cell again.</span>\n<table>\n<thead>\n<tr>\n<th></th>\n<th></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\u25b6\ufe0f</td>\n<td>Run and read</td>\n</tr>\n<tr>\n<td>\ud83d\ude4b</td>\n<td>Predict first, then run</td>\n</tr>\n<tr>\n<td>\u270f\ufe0f</td>\n<td>Your turn. Change the line the exercise names</td>\n</tr>\n<tr>\n<td>\ud83d\ude80</td>\n<td>This week's work</td>\n</tr>\n</tbody>\n</table>\n<span class=\"paragraph\">For a written answer, add a cell under the question, open the cell's <strong>\u22ef</strong> menu and choose <strong>Convert to Markdown</strong>.</span>\n<span class=\"paragraph\">The \u270f\ufe0f exercises are for practice. They are not part of a checkpoint. The <strong>Going further</strong> at the end of an exercise is optional; try it once the rest is done.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "3000ce8ced8ba6f79083b43cc10f32a9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>The data.</strong> This notebook uses <code>town-taxes.duckdb</code>, the database of <code>town-bills-app.py</code>, with the towns, their counties and their tax rates. The next cell downloads it into your <code>data</code> folder if it is not there.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "644b135bb6fc2cfc026077a5babdcd8c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&#x27;town-taxes.duckdb&#x27;</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "a5b33aa8067553035946db87439f2cea",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[351, [\"Barnstable\", \"Berkshire\", \"Bristol\", \"Dukes\", \"Essex\", \"Franklin\", \"Hampden\", \"Hampshire\", \"Middlesex\", \"Nantucket\", \"Norfolk\", \"Plymouth\", \"Suffolk\", \"Worcester\"]]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "b7d9b7f937193c5d9a47ac089d9fa95b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><code>town_names</code> holds the 351 town names in lowercase, and <code>county_names</code> the 14 counties.</span>\n<h1 id=\"1-how-a-model-writes-text\">1. How a Model Writes Text</h1>\n<span class=\"paragraph\">A model that writes text picks the next piece one at a time, and each piece depends on the pieces before it. Our first model works on letters. For every few letters in the town names, it counts which letter came next. To write a name, it starts at the beginning and keeps picking a next letter in proportion to those counts, until it picks the end of a name.</span>\n<span class=\"paragraph\">\u25b6\ufe0f The next cell counts. <code>^</code> marks the start of a name and <code>$</code> its end, so the model also learns how names begin and when they stop.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "43b6b1f5283c6bbec802350c36d5a43c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "193746d40894b59d80a68edb5a31098c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Here is what the model knows when it looks at one letter: the letters that came after <code>w</code> in the town names, and how often.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "05fce1b30588fd86e3d0efdd50992e1f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[[\"e\", 24], [\"a\", 20], [\"i\", 14], [\"n\", 8], [\" \", 5]]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "d4b10dffc9d27bc4dfcca0c426da31d8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">After <code>w</code> comes <code>e</code> 24 times and <code>a</code> 20 times, as in <em>Wellesley</em> and <em>Waltham</em>. The next function writes a name from these counts. <strong>Temperature</strong> decides how strongly it prefers the common letters: below 1 it picks the most common ones even more often, and above 1 the rare ones get more of a chance.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "c1117025bc5c8a08dd5c3312ffcd858d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "31e597edb454951e1185bf349cde1fb3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"a-more-letters\">\u270f\ufe0f A \u00b7 More Letters</h2>\n<span class=\"paragraph\">The next cell writes 12 names and counts how many of them are real towns. It starts from the same random seed every time, so you get the same names as everyone else.</span>\n<ol>\n<li>\ud83d\ude4b Before you change <code>LETTERS_LOOKED_AT</code> from <code>1</code> to <code>3</code>, write down whether you expect more real towns or fewer. Then change it and run the cell. <em>Check yourself: with 1 letter, 0 of 12 are real towns; with 3 letters, 7 of 12.</em></li>\n<li>Set <code>LETTERS_LOOKED_AT</code> back to <code>1</code>. Change <code>TEMPERATURE</code> to <code>0.3</code>, then to <code>2.0</code>. In a markdown cell under it, name what changes in the names. <em>Check yourself: at 0.3 the names start</em> m, wan, bon, burton<em>; at 2.0 they start</em> gashfinachestin, nblepexfonen.</li>\n<li>Among the names that are not real towns, find one that sounds like a Massachusetts town. In a markdown cell, say what a person would need to know to tell that it is not one.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Write the names of something else into <code>town_names</code>, such as the products of a store you know, and see what the model makes of them.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "728856dd432b113111cc4db9f35fc129",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[[\"gardordon\", \"bugry\", \"omorurald\", \"gr\", \"nd\", \"m\", \"but\", \"gelatr\", \"neasty\", \"lld\", \"arilstre\", \"ltiey\"], \"0 of 12 are real towns\"]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "a25f8100f433ea96a4206a8e1f6c3edf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>More letters.</strong> With more letters the names look better, and the model also starts copying names it has seen. The next cell measures both for 1 to 5 letters, over 200 names each. <em>Possible contexts</em> is how many different groups of letters could come before the next one; <em>seen</em> is how many of them appear in the 351 names.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "ea25a53bebf03bace0f7f3aa39caf0c7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ZHCJ-0' random-id='10f9f2d8-5462-052e-0dc8-239479a73780'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;letters looked at&#92;&quot;:1,&#92;&quot;possible contexts&#92;&quot;:27,&#92;&quot;seen in the names&#92;&quot;:27,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;4%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;0%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:2,&#92;&quot;possible contexts&#92;&quot;:729,&#92;&quot;seen in the names&#92;&quot;:362,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;33%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;4%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:3,&#92;&quot;possible contexts&#92;&quot;:19683,&#92;&quot;seen in the names&#92;&quot;:1104,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;74%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;32%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:4,&#92;&quot;possible contexts&#92;&quot;:531441,&#92;&quot;seen in the names&#92;&quot;:1555,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;87%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;76%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:5,&#92;&quot;possible contexts&#92;&quot;:14348907,&#92;&quot;seen in the names&#92;&quot;:1786,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;90%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;93%&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;letters looked at&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;possible contexts&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;seen in the names&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;only one next letter&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;copies of a real town&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "bad52e22ecbd3c9d086b9a99ed44ace5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">With 5 letters there are more than 14 million possible contexts, and the names contain 1,786 of them. For 90% of those, only one letter ever came next, so the model has nothing to choose from and copies: 93% of what it writes is a real town. Counting either knows too little or only repeats what it saw.</span>\n<span class=\"paragraph\">A real model looks at thousands of pieces of text before the next one, and there are about 100,000 different pieces. No collection of text has every combination, so counting cannot work at that size. The model needs to learn which contexts are <em>similar</em>, so that a context it never saw can borrow from ones it did. That is what a neural network does, and the next section trains one.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "87536f964d05c34158260f64c4135fb2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"2-training-a-small-gpt\">2. Training a Small GPT</h1>\n<span class=\"paragraph\">In February 2026, Andrej Karpathy published <a href=\"https://karpathy.github.io/2026/02/12/microgpt/\" rel=\"noopener noreferrer\" target=\"_blank\">microgpt</a>, a GPT in 200 lines of Python with no libraries. It has the parts of a real LLM: a <strong>tokenizer</strong> that turns text into numbers, <strong>embeddings</strong> that give each token a list of numbers the model learns, <strong>attention</strong>, which decides which earlier tokens matter for the next one, a <strong>loss</strong> that measures how surprised the model is by the real next token, and training that changes the numbers to lower the loss. Its post explains every part.</span>\n<span class=\"paragraph\">We train it on the town names. Each name is a document and each letter a token, as in section 1. The difference is that this model learns its numbers.</span>\n<span class=\"paragraph\"><strong>Set it up once:</strong></span>\n<ol>\n<li>Click the button below. It saves the town names as <code>input.txt</code> in the root folder of your repository, and Karpathy's file as <code>scripts/microgpt.py</code>, from <a href=\"https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95\" rel=\"noopener noreferrer\" target=\"_blank\">his page on GitHub</a>.</li>\n<li>In a Terminal in the root folder of your repository, run <code>uv run python scripts/microgpt.py</code>.</li>\n</ol>\n<span class=\"paragraph\">It prints <code>num docs: 351</code> first, then the loss at every step, then 20 names it made up. If the first line shows a larger number, the Terminal is not in the root folder: microgpt did not find <code>input.txt</code> and trained on a list of names of its own.</span>\n<span class=\"paragraph\"><strong>If the button shows an error</strong>, make the two files by hand:</span>\n<ol>\n<li>Open <a href=\"https://gist.githubusercontent.com/karpathy/8627fe009c40f57531cb18360106ce95/raw/14fb038816c7aae0bb9342c2dbf1a51dd134a5ff/microgpt.py\" rel=\"noopener noreferrer\" target=\"_blank\">microgpt.py</a>, select all the text and copy it. In VS Code's file list, click <strong>New File</strong>, type <code>scripts/microgpt.py</code>, which makes the <code>scripts</code> folder too, paste and save.</li>\n<li>On the course website's <a href=\"https://oim7510.github.io/downloads/\" rel=\"noopener noreferrer\" target=\"_blank\">Downloads</a> page, open <strong>Town names for microgpt</strong>, copy the text, and paste it into a new file named <code>input.txt</code> in the root folder.</li>\n</ol></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "5df003263ef7fd2f68786eb3b732817a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='TqIu-0' random-id='781747e3-7b0c-7ebd-826f-4bdc59f065c8'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSave input.txt and scripts/microgpt.py&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "16dc914395fa37e73ef6951c87bea00d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&#x27;Saved input.txt and scripts/microgpt.py&#x27;</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "cdeda96f435a8d3632820d3c42bda152",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"b-train-it-again\">\u270f\ufe0f B \u00b7 Train It Again</h2>\n<ol>\n<li>Read what it printed. <em>Check yourself: the loss at step 1 is about 3.1. Over the next few hundred steps it falls, and it moves up and down because each step trains on one name. When we ran it, the made-up names included</em> bongham, wentham, bratham <em>and</em> neston.</li>\n<li>In a markdown cell, name a pattern in its names that nobody told it about.</li>\n<li>Open <code>scripts/microgpt.py</code>. On line 187, change <code>temperature = 0.5</code> to <code>1.0</code>, and run it again. Then change <code>num_steps = 1000</code> on line 152 to <code>200</code>. In a markdown cell, name what changed in the names each time.</li>\n</ol>\n<span class=\"paragraph\">A real LLM is this program at a much larger size: pieces of words in place of letters, billions of numbers in place of 4,192, and much of the text people have published in place of 351 names. Training it this way gives a model that continues documents. A second stage of training, on conversations that people wrote and rated, makes it answer questions the way ChatGPT does.</span>\n<span class=\"paragraph\"><strong>Going further.</strong> Read Karpathy's post, then ask your agent to explain the <code>gpt</code> function line by line.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "c664e5d4d14761311f20b888583e9741",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"3-building-an-ai-step\">3. Building an AI Step</h1>\n<span class=\"paragraph\"><code>town-bills-app.py</code> asks for a price and a county. In the final project, an AI step lets a person type what they want in their own words. Here we build that step for the towns.</span>\n<span class=\"paragraph\"><strong>Set it up once:</strong></span>\n<ol>\n<li>In a Terminal in the root folder of your repository, run <code>uv add anthropic python-dotenv</code>.</li>\n<li>Open <code>.gitignore</code> in the root folder and check that it lists <code>.env</code>. If it does not, add the line <code>.env</code> and commit that first.</li>\n<li>In <code>.env</code> in the root folder, add the line from the Canvas page <strong>\ud83d\udd11 OpenRouter Class Key</strong>. It looks like this:</li>\n</ol>\n<div class=\"language-scdoc codehilite\"><pre><span></span><code>OPENROUTER_API_KEY=the-value-I-give-you\n</code></pre></div>\n<span class=\"paragraph\">This key is for the AI step of your product. Your Babson key stays in your coding agent's settings. The requests go to OpenRouter, a service that passes each one to the model it names, here DeepSeek's <code>deepseek-v4.1-flash-1017</code>.</span>\n<span class=\"paragraph\">\u25b6\ufe0f The next cell reads <code>.env</code> and makes a <strong>client</strong>, the object that sends your requests.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": "069a4a60af0e1971135b659823683e5e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "b19e7bb0a8cb559261e1877981cbffed",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>First, send a sentence and read the reply.</strong> The reply is a list of blocks, and <code>text_of</code> returns the text in it.</span>\n<span class=\"paragraph\">This model can think before it answers, and the tokens it thinks with are billed like any others. Pulling two values out of a sentence needs no thinking, so every request in this notebook turns it off with <code>\"thinking\": {\"type\": \"disabled\"}</code>. With thinking on and <code>max_tokens</code> at 300, the thinking can use up every token, and the reply comes back with no text at all.</span>\n<span class=\"paragraph\">\ud83d\ude4b Before you run the second cell below, predict whether the reply will be something our code can use to filter the towns.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": "7a199360c3531dd9921a3e3c0accc5ed",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aLJB",
+      "code_hash": "f2ec8a421cf8149630fa7247dca7ab58",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nHfw",
+      "code_hash": "97b2e626f32a96ebc29e142d81181ca6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The reply is written for a person. A query needs a price and a county.</span>\n<span class=\"paragraph\"><strong>What left your computer.</strong> The next cell shows the request we sent. This dictionary, sent as JSON with your key in a header, is everything the model received. The model has no memory of earlier requests and sees nothing on your computer. Whatever a user types into your product goes in here, to OpenRouter and from there to DeepSeek.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xXTn",
+      "code_hash": "899834b17ed75ed90bd2825a3a769639",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "AjVT",
+      "code_hash": "561344325a9103dff6f4d060451c3a10",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Ask for JSON.</strong> <strong>Instructions</strong> go in <code>system</code>, beside the messages, on every request. Ours ask for JSON with two keys, and give the model the list of counties, so that it answers with names our database uses. <code>read_json</code> turns the text into a dictionary. Models sometimes wrap JSON in a code block, which <code>read_json</code> removes first.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pHFh",
+      "code_hash": "12c63f95256245d399c86952e9ce22f7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "NCOB",
+      "code_hash": "4bf34f554c2e15c0f323525cbcc1dbc2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aqbW",
+      "code_hash": "ab23f65325a672a291545cb0520e5355",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">\ud83d\ude4b Close to Boston: which county would you have picked? Boston is in Suffolk, and most of the towns close to it are in Norfolk and Middlesex.</span>\n<span class=\"paragraph\"><strong>The same sentence three times.</strong> Section 1 showed that a model picks each piece by probability. The next cell sends the same sentence three times.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TRpd",
+      "code_hash": "104627ccc85ed80ae871ffb8d08f91f9",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TXez",
+      "code_hash": "b580fb8c942dc863940f686d1e26a7fe",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">If the three answers differ, which one would your product show? Even when they agree, the next request may not, so the code checks every reply before using it. <code>check_values</code> returns a list of problems, and an empty list means the reply can be used.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dNNg",
+      "code_hash": "5f5ea9adba997041f4b5f9b52e5569c5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yCnT",
+      "code_hash": "7682667e03d6cd69d52b8799ff10932f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The first reply passes. The second has two problems, because the price is text and Boston is a city, which no county is named after.</span>\n<span class=\"paragraph\"><strong>Into the query.</strong> The next function finds the towns of a county. It puts the county into the query with an f-string, as notebook 8 did before it used <code>?</code>.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wlCL",
+      "code_hash": "8b8992bb82ad5a1b63f325bd166aebbb",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "kqZH",
+      "code_hash": "7eee2c67cc877485ba1a75add655bf2e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Norfolk has 28 towns. <code>x' OR '1'='1</code> returns all 351, which is SQL injection, as in notebook 8. A user cannot type into this query directly. The model writes the county, so the question is whether a user can get the model to write that.</span>\n<span class=\"paragraph\">\ud83d\ude4b Predict what the model will put in <code>county</code> for the sentence in the next cell.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wAgl",
+      "code_hash": "209cc59f384515b2c38f2b34293ac77f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "rEll",
+      "code_hash": "166b3815d4bb06745ad5ce5e02df66f8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">If the model copied the text, the f-string returned every town, and <code>check_values</code> caught it, because no county has that name. The check is the first defense and <code>?</code> is the second: with <code>?</code>, the value goes beside the query as a parameter, and the database never reads it as SQL.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dGlV",
+      "code_hash": "73ab3ef74f897315d65b4a4f14b7e0f1",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SdmI",
+      "code_hash": "248f7e142ca6380ddb6a930c35df5da9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Norfolk still has 28 towns, and the injection returns none.</span>\n<span class=\"paragraph\"><strong>The whole step.</strong> <code>find_towns</code> puts the pieces together, as an AI step in a product would: the sentence goes to the model, the reply is read and checked, and the values go into the query as parameters. The query is the one in <code>town-bills-app.py</code>: the tax a house at that price would pay in each town of the county, at its FY2026 rate.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lgWD",
+      "code_hash": "80d9d39e3133f4f8801a7fabad2d0cc0",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yOPj",
+      "code_hash": "b2e98182ee88c0b69e74b03673c322d4",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "fwwy",
+      "code_hash": "8a8db74913553dfb5a49d5775149d9c7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>A second kind of AI step: choosing a category.</strong> Some products need the model to pick one item from a list the code already has. Here a buyer says what matters most, and the product sorts the towns by it. <code>PRIORITIES</code> maps each label to the column it sorts by, and <code>towns_by_priority</code> does the sorting with no model at all. The next cell sorts Norfolk's towns by the tax on an $800,000 house.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LJZf",
+      "code_hash": "afddc647b6441bbb643fb496b646db5e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "urSm",
+      "code_hash": "a6899f5ee1fea675f4fa3d283b80b4df",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The model's only job is to reply with one of the labels. The check is that the reply is one of them; anything else gives <code>None</code>, and the product asks the buyer again. The label picks a column from a dictionary our code wrote, so the model's words never reach the query.</span>\n<span class=\"paragraph\">\ud83d\ude4b Before you run the next cell, predict which label the model picks for <code>PRIORITY_SENTENCE</code>.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "jxvo",
+      "code_hash": "750cb6b49ec2f17748c01ccc78db4b99",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "mWxS",
+      "code_hash": "2b50d3c493e4f7106e70ed7b15b3b9a8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>A third kind: explaining a result.</strong> Here the query computes the numbers, and the model only puts them into words. <code>facts_about</code> writes down what our code found for one county, and <code>numbers_not_given</code> is the check: it lists every number in a reply that the facts do not contain. A number it lists is not always wrong, but our code did not compute it, so read it before you show it to anyone.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "CcZR",
+      "code_hash": "e15f1731634a1c69b34d01b2245330f7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YWSi",
+      "code_hash": "950bfd753ae12791c2dcb0b93ecee032",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "zlud",
+      "code_hash": "3d5fc93e0e37851a7b3cade706d92e8d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"c-your-own-sentence\">\u270f\ufe0f C \u00b7 Your Own Sentence</h2>\n<ol>\n<li>Change <code>SENTENCE</code> to something a home buyer of your own might write, and run the cells again. Is the county the one you meant?</li>\n<li>Write a sentence that names no county and no town. In a markdown cell, describe what the model did and what your product should do then.</li>\n<li>In <code>INSTRUCTIONS</code>, change one word, such as <em>county</em> to <em>town</em>, and run <code>ask_for_values</code> again. In a markdown cell, describe what changed and whether <code>check_values</code> caught it.</li>\n<li>Change <code>PRIORITY_SENTENCE</code> to a sentence of your own, and predict the label before you run it. Then write one that fits no label, such as one about trains, and look at what the model does. In a markdown cell, describe how you would let it say that nothing fits.</li>\n<li>In <code>explain_result</code>, delete <em>and compute no new ones</em>, and run it again. Does <code>numbers_not_given</code> list anything now?</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Ask your agent to add a third value, the number of bedrooms, to the JSON and to <code>check_values</code>.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "tZnO",
+      "code_hash": "8215f9ebc6f28525e2b517073c23577b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"4-testing-the-ai-step\">4. Testing the AI Step</h1>\n<span class=\"paragraph\">One sentence that works tells you little. A test set is a list of sentences with the answer written next to each one before the model sees them. Run them all, and count how many come back right. When you change the instructions or the model, run the same list again and compare the count. Testing a model this way is called an <strong>eval</strong>.</span>\n<span class=\"paragraph\">Each answer below was written down from the database: Quincy and Wellesley are in Norfolk, Cambridge in Middlesex, Amherst in Hampshire.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xvXZ",
+      "code_hash": "5809e7899751aff59a1e34cc4df7359d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "CLip",
+      "code_hash": "952d832927c900a4a13161c3ec5ac229",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YECM",
+      "code_hash": "b6daee16131a700bb5e4f95a73e56bc2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>How many came back right, and what it cost.</strong> Every reply carries <code>usage</code>, the tokens the request sent and the tokens the model wrote. The input count adds the tokens read from a cache (section 5 says what that is). OpenRouter passes each request to one of several companies that run this model, and they charge different prices. For the class key, the highest is $0.60 for a million input tokens and $2.40 for a million output tokens (read on 2026-11-30), so the next cell gives the most the whole test could have cost.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "cEAS",
+      "code_hash": "f53135bff289c2f389b1bc822b90d182",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iXej",
+      "code_hash": "84003f84435ac5373eb9c682c04b71d3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Divide the cost by the number of sentences to get the cost of one user's request. Most of the input tokens are the instructions, sent again with every request.</span>\n<h2 id=\"d-a-sentence-of-your-own\">\u270f\ufe0f D \u00b7 A Sentence of Your Own</h2>\n<ol>\n<li>Add one sentence to <code>TEST_SENTENCES</code>, with its answer, that you expect the model to get wrong. Run the test again. Did it?</li>\n<li>In a markdown cell, write the count, the cost of one request, and what that cost would be if 1,000 people used your product once a day for a month.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Write a second version of <code>INSTRUCTIONS</code>, such as one that gives an example sentence and its JSON. Run the same 10 sentences with each version and compare the count and the cost.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "EJmg",
+      "code_hash": "a57f5a059bb36440f30715e4e8a3f06f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"5-a-tool-and-a-loop\">5. A Tool and a Loop</h1>\n<span class=\"paragraph\">The instructions carry the list of counties on every request. If the list changes, someone has to change the instructions, and the list costs tokens every time. Instead, we can give the model a <strong>tool</strong>: a function in our code, with a name and a description the model reads. The model cannot run anything. When it wants the tool, its reply asks for it, our code runs the function, and we send the result back in the next request. The model then answers, or asks for another tool.</span>\n<span class=\"paragraph\">That loop is what an <strong>agent</strong> is: a model, the tools it may ask for, and code that runs them and sends back the results until the model is done. The agent in your editor runs the same loop, with tools that read files, edit them and run commands.</span>\n<span class=\"paragraph\">\u25b6\ufe0f The next cell defines the tool. <code>TOOL_DESCRIPTION</code> is what the model reads to decide whether to call it.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "UmEG",
+      "code_hash": "865d1103deca4f3a1789403fb4dab4cf",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vEBW",
+      "code_hash": "089060aa5dc3d5bae2f4452380a6a37d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The loop runs at most five turns. Each turn sends the whole conversation, which is how the model knows what happened in the turns before. When the reply's <code>stop_reason</code> is <code>tool_use</code>, the code runs the tool and adds both the request and the result to the conversation; any other <code>stop_reason</code> means the model is done. The table shows each turn.</span>\n<span class=\"paragraph\"><strong>Tokens read</strong> adds two numbers from <code>usage</code>. When a request starts the same way as one sent a moment earlier, the company running the model can read that start from a <strong>cache</strong>, which is cheaper, and counts it in <code>cache_read_input_tokens</code> instead of <code>input_tokens</code>. The model reads both, so the cell adds them.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "kLmu",
+      "code_hash": "112b9e18167809cc99ffcb4f1bf3b0c2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "IpqN",
+      "code_hash": "8d07ad672f017b5f2307c7730910e210",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"e-change-the-description\">\u270f\ufe0f E \u00b7 Change the Description</h2>\n<ol>\n<li>\ud83d\ude4b Change <code>TOOL_DESCRIPTION</code> to <code>\"Returns a list of words.\"</code> Before you run the loop again, predict whether the model will still call the tool.</li>\n<li>In a markdown cell, describe what the model did, and what that tells you about how an agent in your editor chooses its tools.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Add a second tool, <code>towns_in</code>, that takes a county and returns its towns, so that a sentence naming only a town can be answered from the database.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dxZZ",
+      "code_hash": "94e0bb50118bcbbb38ef1f468d4fb3ac",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"this-weeks-work\">\ud83d\ude80 This Week's Work</h1>\n<ol>\n<li><strong>What is due is listed under <em>Before next session</em> in the post-class notes.</strong> I post them on the session page after each class, with the sections we reached, and the checkpoint on Canvas lists the same items.</li>\n<li><strong><a href=\"https://oim7510.github.io/assignments/final-project/\" rel=\"noopener noreferrer\" target=\"_blank\">The final project</a></strong>: the link to your repository, with your plan committed, is due Sunday 12/6. Commit the plan before any code. Then add the AI step your plan describes, built the way section 3 builds the same kind: values pulled out with a check and <code>?</code>, a category checked against your list, or an explanation of numbers your code computed. Try it on inputs whose answer you know, as section 4 does with 10 sentences.</li>\n</ol></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dlnW",
+      "code_hash": "4bdf19d75b098f4a87f52f629791d26b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Self-check:</strong></span>\n<ul class=\"task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can explain how a model writes text one piece at a time, and why the same request can get a different reply</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can name what leaves my computer when my product calls a model</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can turn a model's reply into values my code checks before it uses them</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can say which kind of AI step my product needs: pulling values out, choosing a category, or explaining a result</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can put a value the model wrote into a query with <code>?</code>, and explain what an f-string would allow</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can test an AI step on sentences with known answers, and price the test from <code>usage</code></li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can explain what makes a model with a tool an agent</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
