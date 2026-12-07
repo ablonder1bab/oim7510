@@ -15,7 +15,7 @@
 
 import marimo
 
-__generated_with = "0.25.2"
+__generated_with = "0.26.1"
 app = marimo.App(width="medium", sql_output="polars")
 
 
@@ -61,7 +61,6 @@ def _(mo):
 
     The ✏️ exercises are for practice. They are not part of a checkpoint. The **Going further** at the end of an exercise is optional; try it once the rest is done.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -69,7 +68,6 @@ def _(mo):
     mo.md(r"""
     **The data.** This notebook uses `town-taxes.duckdb`, the database of `town-bills-app.py`, with the towns, their counties and their tax rates. The next cell downloads it into your `data` folder if it is not there.
     """)
-    return
 
 
 @app.cell
@@ -112,7 +110,6 @@ def _(mo):
 
     ▶️ The next cell counts. `^` marks the start of a name and `$` its end, so the model also learns how names begin and when they stop.
     """)
-    return
 
 
 @app.cell
@@ -135,13 +132,11 @@ def _(mo):
     mo.md(r"""
     Here is what the model knows when it looks at one letter: the letters that came after `w` in the town names, and how often.
     """)
-    return
 
 
 @app.cell
 def _(count_next_letters, town_names):
     count_next_letters(town_names, 1)["w"].most_common(5)
-    return
 
 
 @app.cell(hide_code=True)
@@ -149,7 +144,6 @@ def _(mo):
     mo.md(r"""
     After `w` comes `e` 24 times and `a` 20 times, as in *Wellesley* and *Waltham*. The next function writes a name from these counts. **Temperature** decides how strongly it prefers the common letters: below 1 it picks the most common ones even more often, and above 1 the rare ones get more of a chance.
     """)
-    return
 
 
 @app.function
@@ -180,7 +174,6 @@ def _(mo):
 
     **Going further.** Write the names of something else into `town_names`, such as the products of a store you know, and see what the model makes of them.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -188,7 +181,6 @@ def _(mo):
     mo.md(r"""
     I think the names will be more accurate names with more letters looked at.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -196,7 +188,6 @@ def _(mo):
     mo.md(r"""
     A person would just need to look at a map or list of towns to confirm the names of the real town. Whats displyed is gibberish
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -204,7 +195,6 @@ def _(mo):
     mo.md(r"""
     Many of the names would match the pattern ending in ton but you would really need an actual list of massachusetts town names to confirm the real towns.
     """)
-    return
 
 
 @app.cell
@@ -221,7 +211,6 @@ def _(count_next_letters, random, town_names):
     ]
     real_towns_made = sum(made in town_names for made in made_names)
     made_names, f"{real_towns_made} of 12 are real towns"
-    return
 
 
 @app.cell(hide_code=True)
@@ -229,7 +218,6 @@ def _(mo):
     mo.md(r"""
     **More letters.** With more letters the names look better, and the model also starts copying names it has seen. The next cell measures both for 1 to 5 letters, over 200 names each. *Possible contexts* is how many different groups of letters could come before the next one; *seen* is how many of them appear in the 351 names.
     """)
-    return
 
 
 @app.cell
@@ -248,7 +236,6 @@ def _(count_next_letters, pl, random, town_names):
             "copies of a real town": f"{sum(m in town_names for m in _made) / len(_made):.0%}",
         })
     pl.DataFrame(_rows)
-    return
 
 
 @app.cell(hide_code=True)
@@ -258,7 +245,6 @@ def _(mo):
 
     A real model looks at thousands of pieces of text before the next one, and there are about 100,000 different pieces. No collection of text has every combination, so counting cannot work at that size. The model needs to learn which contexts are *similar*, so that a context it never saw can borrow from ones it did. That is what a neural network does, and the next section trains one.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -282,7 +268,6 @@ def _(mo):
     1. Open [microgpt.py](https://gist.githubusercontent.com/karpathy/8627fe009c40f57531cb18360106ce95/raw/14fb038816c7aae0bb9342c2dbf1a51dd134a5ff/microgpt.py), select all the text and copy it. In VS Code's file list, click **New File**, type `scripts/microgpt.py`, which makes the `scripts` folder too, paste and save.
     2. On the course website's [Downloads](https://oim7510.github.io/downloads/) page, open **Town names for microgpt**, copy the text, and paste it into a new file named `input.txt` in the root folder.
     """)
-    return
 
 
 @app.cell
@@ -305,7 +290,6 @@ def _(get_microgpt, mo, requests, town_names):
     _reply.raise_for_status()
     (_root / "scripts" / "microgpt.py").write_text(_reply.text)
     "Saved input.txt and scripts/microgpt.py"
-    return
 
 
 @app.cell(hide_code=True)
@@ -321,7 +305,6 @@ def _(mo):
 
     **Going further.** Read Karpathy's post, then ask your agent to explain the `gpt` function line by line.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -329,7 +312,6 @@ def _(mo):
     mo.md(r"""
     It seems like the words are shorter and started sounding less like real names.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -356,7 +338,6 @@ def _(mo):
     sample 19: wayngling
     sample 20: lesthiad
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -380,7 +361,6 @@ def _(mo):
 
     ▶️ The next cell reads `.env` and makes a **client**, the object that sends your requests.
     """)
-    return
 
 
 @app.cell
@@ -419,7 +399,13 @@ def _(mo):
 
     🙋 Before you run the second cell below, predict whether the reply will be something our code can use to filter the towns.
     """)
-    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    I predict the code will not work
+    """)
 
 
 @app.cell
@@ -427,7 +413,7 @@ def _():
     def text_of(model_reply):
         return "".join(block.text for block in model_reply.content if block.type == "text")
 
-    SENTENCE = "Two children, a house around 800,000 dollars, close to Boston."
+    SENTENCE = "I need a 3 bedroom with a basement for extra space and a fenced in yard under 900k."
     return SENTENCE, text_of
 
 
@@ -451,13 +437,11 @@ def _(mo):
 
     **What left your computer.** The next cell shows the request we sent. This dictionary, sent as JSON with your key in a header, is everything the model received. The model has no memory of earlier requests and sees nothing on your computer. Whatever a user types into your product goes in here, to OpenRouter and from there to DeepSeek.
     """)
-    return
 
 
 @app.cell
 def _(first_request, mo):
     mo.json(first_request)
-    return
 
 
 @app.cell(hide_code=True)
@@ -465,15 +449,14 @@ def _(mo):
     mo.md(r"""
     **Ask for JSON.** **Instructions** go in `system`, beside the messages, on every request. Ours ask for JSON with two keys, and give the model the list of counties, so that it answers with names our database uses. `read_json` turns the text into a dictionary. Models sometimes wrap JSON in a code block, which `read_json` removes first.
     """)
-    return
 
 
 @app.cell
-def _(MODEL, client, county_names, json, text_of):
+def _(MODEL, client, json, text_of, town_names):
     INSTRUCTIONS = (
         "Read what a home buyer wrote. Reply with JSON only, with two keys: "
         '"price", the price of the house in dollars as a number, and '
-        '"county", one of these Massachusetts counties: ' + ", ".join(county_names) + "."
+        '"town", one of these Massachusetts towns: ' + ", ".join(town_names) + "."
     )
 
     def read_json(text):
@@ -502,7 +485,6 @@ def _(MODEL, client, county_names, json, text_of):
 @app.cell
 def _(SENTENCE, ask_for_values):
     ask_for_values(SENTENCE)[0]
-    return
 
 
 @app.cell(hide_code=True)
@@ -512,13 +494,11 @@ def _(mo):
 
     **The same sentence three times.** Section 1 showed that a model picks each piece by probability. The next cell sends the same sentence three times.
     """)
-    return
 
 
 @app.cell
 def _(SENTENCE, ask_for_values):
     [ask_for_values(SENTENCE)[0] for _ in range(3)]
-    return
 
 
 @app.cell(hide_code=True)
@@ -526,7 +506,6 @@ def _(mo):
     mo.md(r"""
     If the three answers differ, which one would your product show? Even when they agree, the next request may not, so the code checks every reply before using it. `check_values` returns a list of problems, and an empty list means the reply can be used.
     """)
-    return
 
 
 @app.cell
@@ -556,7 +535,6 @@ def _(mo):
 
     **Into the query.** The next function finds the towns of a county. It puts the county into the query with an f-string, as notebook 8 did before it used `?`.
     """)
-    return
 
 
 @app.cell
@@ -578,7 +556,6 @@ def _(mo):
 
     🙋 Predict what the model will put in `county` for the sentence in the next cell.
     """)
-    return
 
 
 @app.cell
@@ -595,7 +572,6 @@ def _(ask_for_values, check_values, duckdb, towns_in_county_with_fstring):
         "problems check_values finds": check_values(injected_values),
         "towns with the f-string": _towns_found,
     }
-    return
 
 
 @app.cell(hide_code=True)
@@ -603,7 +579,6 @@ def _(mo):
     mo.md(r"""
     If the model copied the text, the f-string returned every town, and `check_values` caught it, because no county has that name. The check is the first defense and `?` is the second: with `?`, the value goes beside the query as a parameter, and the database never reads it as SQL.
     """)
-    return
 
 
 @app.cell
@@ -612,7 +587,6 @@ def _(ask):
         return ask("SELECT name, county FROM towns WHERE county = ? ORDER BY name", [county])
 
     [towns_in_county("Norfolk").height, towns_in_county("x' OR '1'='1").height]
-    return
 
 
 @app.cell(hide_code=True)
@@ -622,7 +596,6 @@ def _(mo):
 
     **The whole step.** `find_towns` puts the pieces together, as an AI step in a product would: the sentence goes to the model, the reply is read and checked, and the values go into the query as parameters. The query is the one in `town-bills-app.py`: the tax a house at that price would pay in each town of the county, at its FY2026 rate.
     """)
-    return
 
 
 @app.cell
@@ -650,7 +623,6 @@ def _(ask, ask_for_values, check_values):
 @app.cell
 def _(SENTENCE, find_towns):
     find_towns(SENTENCE)
-    return
 
 
 @app.cell(hide_code=True)
@@ -658,7 +630,6 @@ def _(mo):
     mo.md(r"""
     **A second kind of AI step: choosing a category.** Some products need the model to pick one item from a list the code already has. Here a buyer says what matters most, and the product sorts the towns by it. `PRIORITIES` maps each label to the column it sorts by, and `towns_by_priority` does the sorting with no model at all. The next cell sorts Norfolk's towns by the tax on an $800,000 house.
     """)
-    return
 
 
 @app.cell
@@ -695,12 +666,11 @@ def _(mo):
 
     🙋 Before you run the next cell, predict which label the model picks for `PRIORITY_SENTENCE`.
     """)
-    return
 
 
 @app.cell
 def _(MODEL, PRIORITIES, client, text_of, towns_by_priority):
-    PRIORITY_SENTENCE = "We just want the smallest property tax bill we can find."
+    PRIORITY_SENTENCE = "We just want the best school districts."
 
     def choose_priority(sentence):
         model_reply = client.messages.create(
@@ -723,7 +693,6 @@ def _(MODEL, PRIORITIES, client, text_of, towns_by_priority):
         if _label
         else "No label matched. Ask the buyer again.",
     )
-    return
 
 
 @app.cell(hide_code=True)
@@ -731,7 +700,6 @@ def _(mo):
     mo.md(r"""
     **A third kind: explaining a result.** Here the query computes the numbers, and the model only puts them into words. `facts_about` writes down what our code found for one county, and `numbers_not_given` is the check: it lists every number in a reply that the facts do not contain. A number it lists is not always wrong, but our code did not compute it, so read it before you show it to anyone.
     """)
-    return
 
 
 @app.cell
@@ -764,7 +732,7 @@ def _(MODEL, client, norfolk_facts, numbers_not_given, text_of):
             thinking={"type": "disabled"},
             system=(
                 "Explain these facts to a home buyer in two sentences. "
-                "Use only the numbers given, and compute no new ones."
+                "Use only the numbers given."
             ),
             messages=[{"role": "user", "content": facts}],
         )
@@ -775,7 +743,6 @@ def _(MODEL, client, norfolk_facts, numbers_not_given, text_of):
         "explanation": norfolk_explanation,
         "numbers not in the facts": numbers_not_given(norfolk_explanation, norfolk_facts),
     }
-    return
 
 
 @app.cell(hide_code=True)
@@ -791,7 +758,41 @@ def _(mo):
 
     **Going further.** Ask your agent to add a third value, the number of bedrooms, to the JSON and to `check_values`.
     """)
-    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    1. "We want a house less than a million dollars with 3 bedrooms that is close to the Mass Pike to easily commute to Boston for work." I ran this but it was not the county i was looking for being worcester. That is way to far from Boston.
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    2. i ran SENTENCE = "I need a 3 bedroom with a basement for extra space and a fenced in yard under 900k." and the cell didnt like that and asked for more clarifying information and stated it does not have access to live data.
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    3. Changing the county to town gave me more specific areas that could work for me
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    4. i asked to look for the best school districts and it came back with the towns that had the best school districts which included Dover, wellesley, Cohaset, Needham and Westwood
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    5. I was surprised the answer number is not in the facts is still empty. I expected the the model mightcompute things like the difference between  the lowest and highest tax break once i removed the instruction telling it not to. It only reported the numbers from the original facts
+    """)
 
 
 @app.cell(hide_code=True)
@@ -803,7 +804,6 @@ def _(mo):
 
     Each answer below was written down from the database: Quincy and Wellesley are in Norfolk, Cambridge in Middlesex, Amherst in Hampshire.
     """)
-    return
 
 
 @app.cell
@@ -819,6 +819,7 @@ def _():
         ("A family home in Quincy, 750 thousand.", 750_000, "Norfolk"),
         ("We are moving to Pittsfield and can spend $350,000.", 350_000, "Berkshire"),
         ("Wellesley, a house with a yard, about $1,200,000.", 1_200_000, "Norfolk"),
+        ("We want a beautiful home in Natick between 1.1 and 1.4 million.", 1_250_000, "Middlesex"),
     ]
     len(TEST_SENTENCES)
     return (TEST_SENTENCES,)
@@ -850,7 +851,6 @@ def _(mo):
     mo.md(r"""
     **How many came back right, and what it cost.** Every reply carries `usage`, the tokens the request sent and the tokens the model wrote. The input count adds the tokens read from a cache (section 5 says what that is). OpenRouter passes each request to one of several companies that run this model, and they charge different prices. For the class key, the highest is $0.60 for a million input tokens and $2.40 for a million output tokens (read on 2026-11-30), so the next cell gives the most the whole test could have cost.
     """)
-    return
 
 
 @app.cell
@@ -864,7 +864,6 @@ def _(test_results, test_tokens):
         **test_tokens,
         "at most, in dollars": round(_dollars, 6),
     }
-    return
 
 
 @app.cell(hide_code=True)
@@ -879,7 +878,20 @@ def _(mo):
 
     **Going further.** Write a second version of `INSTRUCTIONS`, such as one that gives an example sentence and its JSON. Run the same 10 sentences with each version and compare the count and the cost.
     """)
-    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    1. Every single county line came back as none but this may be due to the previous changes i made with the code
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    i am seeing the 0.008557 cost per request/11 = 0.0007779. for 1000 people, each making a request per day for 30 days this would equal 30,000 requests x 0.0007779= $23.34 per month
+    """)
 
 
 @app.cell(hide_code=True)
@@ -893,7 +905,6 @@ def _(mo):
 
     ▶️ The next cell defines the tool. `TOOL_DESCRIPTION` is what the model reads to decide whether to call it.
     """)
-    return
 
 
 @app.cell
@@ -923,7 +934,6 @@ def _(mo):
 
     **Tokens read** adds two numbers from `usage`. When a request starts the same way as one sent a moment earlier, the company running the model can read that start from a **cache**, which is cheaper, and counts it in `cache_read_input_tokens` instead of `input_tokens`. The model reads both, so the cell adds them.
     """)
-    return
 
 
 @app.cell
@@ -962,7 +972,6 @@ def _(MODEL, SENTENCE, client, counties_tool, pl, run_tool, text_of):
             ],
         })
     pl.DataFrame(_turns), text_of(_reply)
-    return
 
 
 @app.cell(hide_code=True)
@@ -975,7 +984,6 @@ def _(mo):
 
     **Going further.** Add a second tool, `towns_in`, that takes a county and returns its towns, so that a sentence naming only a town can be answered from the database.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -986,7 +994,6 @@ def _(mo):
     1. **What is due is listed under *Before next session* in the post-class notes.** I post them on the session page after each class, with the sections we reached, and the checkpoint on Canvas lists the same items.
     2. **[The final project](https://oim7510.github.io/assignments/final-project/)**: the link to your repository, with your plan committed, is due Sunday 12/6. Commit the plan before any code. Then add the AI step your plan describes, built the way section 3 builds the same kind: values pulled out with a check and `?`, a category checked against your list, or an explanation of numbers your code computed. Try it on inputs whose answer you know, as section 4 does with 10 sentences.
     """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -1002,7 +1009,6 @@ def _(mo):
     - [ ] I can test an AI step on sentences with known answers, and price the test from `usage`
     - [ ] I can explain what makes a model with a tool an agent
     """)
-    return
 
 
 if __name__ == "__main__":
