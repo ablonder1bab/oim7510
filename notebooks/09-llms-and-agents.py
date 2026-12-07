@@ -183,11 +183,36 @@ def _(mo):
     return
 
 
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    I think the names will be more accurate names with more letters looked at.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    A person would just need to look at a map or list of towns to confirm the names of the real town. Whats displyed is gibberish
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    Many of the names would match the pattern ending in ton but you would really need an actual list of massachusetts town names to confirm the real towns.
+    """)
+    return
+
+
 @app.cell
 def _(count_next_letters, random, town_names):
-    LETTERS_LOOKED_AT = 1
+    LETTERS_LOOKED_AT = 3
 
-    TEMPERATURE = 1.0
+
+    TEMPERATURE = 1
 
     _generator = random.Random(7)
     _counts = count_next_letters(town_names, LETTERS_LOOKED_AT)
@@ -295,6 +320,41 @@ def _(mo):
     A real LLM is this program at a much larger size: pieces of words in place of letters, billions of numbers in place of 4,192, and much of the text people have published in place of 351 names. Training it this way gives a model that continues documents. A second stage of training, on conversations that people wrote and rated, makes it answer questions the way ChatGPT does.
 
     **Going further.** Read Karpathy's post, then ask your agent to explain the `gpt` function line by line.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    It seems like the words are shorter and started sounding less like real names.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    It printed ample  1: eadsston
+    sample  2: share
+    sample  3: sewnbor
+    sample  4: bongham
+    sample  5: angham
+    sample  6: ninmer
+    sample  7: rolle
+    sample  8: neston
+    sample  9: hamar
+    sample 10: coumen
+    sample 11: bratham
+    sample 12: arin
+    sample 13: pammar
+    sample 14: wentham
+    sample 15: wanlind
+    sample 16: nallest
+    sample 17: oropon
+    sample 18: marngham
+    sample 19: wayngling
+    sample 20: lesthiad
     """)
     return
 
