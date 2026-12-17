@@ -7,28 +7,14 @@
   "cells": [
     {
       "id": "Hbol",
-      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
       "id": "MJUe",
-      "code_hash": "c4cdda877dd6454750fcb42a4643e65c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -59,28 +45,14 @@
     },
     {
       "id": "lEQa",
-      "code_hash": "644b135bb6fc2cfc026077a5babdcd8c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;town-taxes.duckdb&#x27;</pre>"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
       "id": "PKri",
-      "code_hash": "a5b33aa8067553035946db87439f2cea",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[351, [\"Barnstable\", \"Berkshire\", \"Bristol\", \"Dukes\", \"Essex\", \"Franklin\", \"Hampden\", \"Hampshire\", \"Middlesex\", \"Nantucket\", \"Norfolk\", \"Plymouth\", \"Suffolk\", \"Worcester\"]]"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -98,15 +70,8 @@
     },
     {
       "id": "SFPL",
-      "code_hash": "43b6b1f5283c6bbec802350c36d5a43c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -124,15 +89,8 @@
     },
     {
       "id": "RGSE",
-      "code_hash": "05fce1b30588fd86e3d0efdd50992e1f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[[\"e\", 24], [\"a\", 20], [\"i\", 14], [\"n\", 8], [\" \", 5]]"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -150,15 +108,8 @@
     },
     {
       "id": "emfo",
-      "code_hash": "c1117025bc5c8a08dd5c3312ffcd858d",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -215,15 +166,8 @@
     },
     {
       "id": "ROlb",
-      "code_hash": "6a96ebb0e44f8d4823005028b6e19437",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[[\"georgetown\", \"blackstone\", \"templeton\", \"malden\", \"newbury\", \"whatham\", \"marlton\", \"nortown\", \"royalston\", \"barnster\", \"monson\", \"wobury\"], \"7 of 12 are real towns\"]"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -241,15 +185,8 @@
     },
     {
       "id": "TqIu",
-      "code_hash": "ea25a53bebf03bace0f7f3aa39caf0c7",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='TqIu-0' random-id='33e42df2-62d6-a34e-cf82-57e012a50e84'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;letters looked at&#92;&quot;:1,&#92;&quot;possible contexts&#92;&quot;:27,&#92;&quot;seen in the names&#92;&quot;:27,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;4%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;0%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:2,&#92;&quot;possible contexts&#92;&quot;:729,&#92;&quot;seen in the names&#92;&quot;:362,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;33%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;4%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:3,&#92;&quot;possible contexts&#92;&quot;:19683,&#92;&quot;seen in the names&#92;&quot;:1104,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;74%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;32%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:4,&#92;&quot;possible contexts&#92;&quot;:531441,&#92;&quot;seen in the names&#92;&quot;:1555,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;87%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;76%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:5,&#92;&quot;possible contexts&#92;&quot;:14348907,&#92;&quot;seen in the names&#92;&quot;:1786,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;90%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;93%&#92;&quot;}&#93;&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;letters looked at&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;possible contexts&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;seen in the names&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;only one next letter&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;copies of a real town&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -280,28 +217,14 @@
     },
     {
       "id": "ulZA",
-      "code_hash": "5df003263ef7fd2f68786eb3b732817a",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='ulZA-0' random-id='f5d81a7e-60c8-385e-307f-26bedf5dc1ba'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSave input.txt and scripts/microgpt.py&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element>"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
       "id": "ecfG",
-      "code_hash": "16dc914395fa37e73ef6951c87bea00d",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;Click the button to save input.txt and scripts/microgpt.py.&#x27;</pre>"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -319,12 +242,12 @@
     },
     {
       "id": "ZBYS",
-      "code_hash": "896d9bf198ec4dcd97cf0b599753b68b",
+      "code_hash": "6cd23894ae1406634274d68d26f5e354",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">It seems like the words are shorter and started sounding less like real names.</span></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">After increasing the temperature the names are more crazy looking and longer. After i changed line 152 the names got shorter but got even crazier looking.</span></span>"
           }
         }
       ],
@@ -332,12 +255,12 @@
     },
     {
       "id": "aLJB",
-      "code_hash": "c8f26e935d1cb437256d42e3e4aed0b7",
+      "code_hash": "2dc8410d5811c77b70a6ee24d5eae9f6",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">It printed ample  1: eadsston\nsample  2: share\nsample  3: sewnbor\nsample  4: bongham\nsample  5: angham\nsample  6: ninmer\nsample  7: rolle\nsample  8: neston\nsample  9: hamar\nsample 10: coumen\nsample 11: bratham\nsample 12: arin\nsample 13: pammar\nsample 14: wentham\nsample 15: wanlind\nsample 16: nallest\nsample 17: oropon\nsample 18: marngham\nsample 19: wayngling\nsample 20: lesthiad</span></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ol start=\"2\">\n<li>A lot of the made-up names end in -ham, like bongham, angham, bratham, wentham and marngham. Real Massachusetts towns do this too, like Wrentham, Needham and Dedham. Nobody told the model that, it just picked up on it from counting letters in the 351 real names.</li>\n</ol></span>"
           }
         }
       ],
@@ -358,15 +281,8 @@
     },
     {
       "id": "xXTn",
-      "code_hash": "069a4a60af0e1971135b659823683e5e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;The client is ready.&#x27;</pre>"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -383,7 +299,7 @@
       "console": []
     },
     {
-      "id": "hWEc",
+      "id": "pHFh",
       "code_hash": "06858fb978310c35df9a17e4d441332a",
       "outputs": [
         {
@@ -396,33 +312,19 @@
       "console": []
     },
     {
-      "id": "pHFh",
-      "code_hash": "1056b837be87db16df3f73c03a156c5d",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": []
-    },
-    {
       "id": "NCOB",
-      "code_hash": "f2ec8a421cf8149630fa7247dca7ab58",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Got it \u2014 here's what I'd flag before we go further: <strong>I don't have access to live listings or a location from you</strong>, so I can't pull actual homes yet. To make this useful, I need a few things:</span>\n<ol>\n<li><strong>Location</strong> \u2014 city/neighborhood or metro area (this drives everything under $900k)</li>\n<li><strong>Budget flexibility</strong> \u2014 is $900k a hard ceiling or a stretch target?</li>\n<li><strong>Must-haves vs. nice-to-haves</strong> \u2014 e.g., does the basement need to be finished? Bedrooms on same floor? Garage?</li>\n</ol>\n<span class=\"paragraph\"><strong>What your criteria typically gets you</strong> (general market context, varies hugely by region):</span>\n<ul>\n<li>In most mid-tier metros, a 3BR + basement + fenced yard under $900k is very achievable, often with room to spare</li>\n<li>In high-cost coastal markets, $900k may mean a smaller footprint, a less-finished basement, or a longer commute</li>\n<li>\"Fenced yard\" is often a quick DIY add \u2014 worth not filtering too hard on it if it shrinks your pool</li>\n</ul>\n<span class=\"paragraph\"><strong>Once you tell me the location</strong>, I can help you:</span>\n<ul>\n<li>Sanity-check whether $900k is realistic there</li>\n<li>Identify which neighborhoods hit your combo</li>\n<li>Build search filters (Zillow/Redfin/MLS) that match your exact criteria</li>\n<li>Draft questions to ask listing agents (basement waterproofing, fence permits, etc.)</li>\n</ul>\n<span class=\"paragraph\">Where are</span></span>"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
       "id": "aqbW",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TRpd",
       "code_hash": "97b2e626f32a96ebc29e142d81181ca6",
       "outputs": [
         {
@@ -435,20 +337,13 @@
       "console": []
     },
     {
-      "id": "TRpd",
-      "code_hash": "899834b17ed75ed90bd2825a3a769639",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-json-output data-json-data='{&quot;model&quot;:&quot;deepseek/deepseek-v4.1-flash-1017&quot;,&quot;max_tokens&quot;:300,&quot;thinking&quot;:{&quot;type&quot;:&quot;disabled&quot;},&quot;messages&quot;:&#91;{&quot;role&quot;:&quot;user&quot;,&quot;content&quot;:&quot;I need a 3 bedroom with a basement for extra space and a fenced in yard under 900k.&quot;}&#93;}' data-value-types='&quot;json&quot;'></marimo-json-output>"
-          }
-        }
-      ],
+      "id": "TXez",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "TXez",
+      "id": "dNNg",
       "code_hash": "561344325a9103dff6f4d060451c3a10",
       "outputs": [
         {
@@ -461,33 +356,19 @@
       "console": []
     },
     {
-      "id": "dNNg",
-      "code_hash": "5f8baecb9f208a30204baf9b76c9f173",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": []
-    },
-    {
       "id": "yCnT",
-      "code_hash": "4bf34f554c2e15c0f323525cbcc1dbc2",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"price\": 900000, \"town\": \"boston\"}"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
       "id": "wlCL",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "kqZH",
       "code_hash": "ab23f65325a672a291545cb0520e5355",
       "outputs": [
         {
@@ -500,20 +381,13 @@
       "console": []
     },
     {
-      "id": "kqZH",
-      "code_hash": "104627ccc85ed80ae871ffb8d08f91f9",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[{\"price\": 900000, \"town\": \"boston\"}, {\"price\": 900000, \"town\": \"boston\"}, {\"price\": 900000, \"town\": \"boston\"}]"
-          }
-        }
-      ],
+      "id": "wAgl",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "wAgl",
+      "id": "rEll",
       "code_hash": "b580fb8c942dc863940f686d1e26a7fe",
       "outputs": [
         {
@@ -526,20 +400,13 @@
       "console": []
     },
     {
-      "id": "rEll",
-      "code_hash": "5f5ea9adba997041f4b5f9b52e5569c5",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[[], [\"the price is not a number: 'about 800k'\", \"not a county in the database: 'Boston'\"]]"
-          }
-        }
-      ],
+      "id": "dGlV",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "dGlV",
+      "id": "SdmI",
       "code_hash": "7682667e03d6cd69d52b8799ff10932f",
       "outputs": [
         {
@@ -552,20 +419,13 @@
       "console": []
     },
     {
-      "id": "SdmI",
-      "code_hash": "8b8992bb82ad5a1b63f325bd166aebbb",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[28, 351]"
-          }
-        }
-      ],
+      "id": "lgWD",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "lgWD",
+      "id": "yOPj",
       "code_hash": "7eee2c67cc877485ba1a75add655bf2e",
       "outputs": [
         {
@@ -578,20 +438,13 @@
       "console": []
     },
     {
-      "id": "yOPj",
-      "code_hash": "209cc59f384515b2c38f2b34293ac77f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"what the model wrote\": {\"price\": 500000, \"town\": null}, \"problems check_values finds\": [\"not a county in the database: None\"], \"towns with the f-string\": 0}"
-          }
-        }
-      ],
+      "id": "fwwy",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "fwwy",
+      "id": "LJZf",
       "code_hash": "166b3815d4bb06745ad5ce5e02df66f8",
       "outputs": [
         {
@@ -604,20 +457,13 @@
       "console": []
     },
     {
-      "id": "LJZf",
-      "code_hash": "73ab3ef74f897315d65b4a4f14b7e0f1",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[28, 0]"
-          }
-        }
-      ],
+      "id": "urSm",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "urSm",
+      "id": "jxvo",
       "code_hash": "248f7e142ca6380ddb6a930c35df5da9",
       "outputs": [
         {
@@ -630,33 +476,19 @@
       "console": []
     },
     {
-      "id": "jxvo",
-      "code_hash": "80d9d39e3133f4f8801a7fabad2d0cc0",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": []
-    },
-    {
       "id": "mWxS",
-      "code_hash": "b2e98182ee88c0b69e74b03673c322d4",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;The AI step could not read that: not a county in the database: None&#x27;</pre>"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
       "id": "CcZR",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YWSi",
       "code_hash": "8a8db74913553dfb5a49d5775149d9c7",
       "outputs": [
         {
@@ -669,20 +501,13 @@
       "console": []
     },
     {
-      "id": "YWSi",
-      "code_hash": "afddc647b6441bbb643fb496b646db5e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='YWSi-0' random-id='0e9e6aad-1643-fc2f-f5d7-4be517b84d31'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;town&#92;&quot;:&#92;&quot;Canton&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:7800,&#92;&quot;typical_home_value&#92;&quot;:868560,&#92;&quot;income_per_person&#92;&quot;:73374},{&#92;&quot;town&#92;&quot;:&#92;&quot;Norwood&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:7856,&#92;&quot;typical_home_value&#92;&quot;:719477,&#92;&quot;income_per_person&#92;&quot;:58355},{&#92;&quot;town&#92;&quot;:&#92;&quot;Braintree&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8048,&#92;&quot;typical_home_value&#92;&quot;:726203,&#92;&quot;income_per_person&#92;&quot;:52904},{&#92;&quot;town&#92;&quot;:&#92;&quot;Weymouth&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8096,&#92;&quot;typical_home_value&#92;&quot;:613486,&#92;&quot;income_per_person&#92;&quot;:45212},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8136,&#92;&quot;typical_home_value&#92;&quot;:2020758,&#92;&quot;income_per_person&#92;&quot;:212430}&#93;&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;town&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;tax_on_this_house&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;typical_home_value&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;income_per_person&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "id": "zlud",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "zlud",
+      "id": "tZnO",
       "code_hash": "a6899f5ee1fea675f4fa3d283b80b4df",
       "outputs": [
         {
@@ -695,20 +520,13 @@
       "console": []
     },
     {
-      "id": "tZnO",
-      "code_hash": "cd8cbd5dafba2c49097159ca6ba4434e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[\"highest income\", \"text/html:<marimo-ui-element object-id='tZnO-0' random-id='c65bef0e-be5f-5132-ad81-c8af3afad0d4'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;town&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8952,&#92;&quot;typical_home_value&#92;&quot;:1705816,&#92;&quot;income_per_person&#92;&quot;:264727},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8136,&#92;&quot;typical_home_value&#92;&quot;:2020758,&#92;&quot;income_per_person&#92;&quot;:212430},{&#92;&quot;town&#92;&quot;:&#92;&quot;Cohasset&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:9080,&#92;&quot;typical_home_value&#92;&quot;:1481437,&#92;&quot;income_per_person&#92;&quot;:154676},{&#92;&quot;town&#92;&quot;:&#92;&quot;Needham&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8664,&#92;&quot;typical_home_value&#92;&quot;:1541061,&#92;&quot;income_per_person&#92;&quot;:139002},{&#92;&quot;town&#92;&quot;:&#92;&quot;Westwood&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:10296,&#92;&quot;typical_home_value&#92;&quot;:1250705,&#92;&quot;income_per_person&#92;&quot;:127497}&#93;&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;town&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;tax_on_this_house&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;typical_home_value&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;income_per_person&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>\"]"
-          }
-        }
-      ],
+      "id": "xvXZ",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "xvXZ",
+      "id": "CLip",
       "code_hash": "2b50d3c493e4f7106e70ed7b15b3b9a8",
       "outputs": [
         {
@@ -721,33 +539,19 @@
       "console": []
     },
     {
-      "id": "CLip",
-      "code_hash": "e15f1731634a1c69b34d01b2245330f7",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;County: Norfolk. Price of the house: $800,000. Towns compared: 28. Lowest tax: Canton, $7,800. Highest tax: Sharon, $13,720.&#x27;</pre>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
       "id": "YECM",
-      "code_hash": "bed231a3b8f4e3446a29652ea93fd26b",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"explanation\": \"In Norfolk County, a $800,000 home would pay $7,800 in yearly taxes in Canton (the lowest among 28 towns) and $13,720 in Sharon (the highest).\", \"numbers not in the facts\": []}"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
       "id": "cEAS",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iXej",
       "code_hash": "3d5fc93e0e37851a7b3cade706d92e8d",
       "outputs": [
         {
@@ -760,7 +564,7 @@
       "console": []
     },
     {
-      "id": "Vqcf",
+      "id": "EJmg",
       "code_hash": "62f3dda0499af385c8121dcb7117407c",
       "outputs": [
         {
@@ -773,7 +577,7 @@
       "console": []
     },
     {
-      "id": "OOTu",
+      "id": "UmEG",
       "code_hash": "bf3acd3b8b617f15b42e0fbb7a966786",
       "outputs": [
         {
@@ -786,20 +590,20 @@
       "console": []
     },
     {
-      "id": "zDsh",
-      "code_hash": "a302a65f96660156404049e170f5944f",
+      "id": "vEBW",
+      "code_hash": "c7e88bc79bf24995da1d3a7baeacf5eb",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ol start=\"3\">\n<li>Changing the county to town gave me more specific areas that could work for me</li>\n</ol></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ol start=\"3\">\n<li>Changing the county to town in the instructions makes the model reply with a key named town instead of county. They check values only ever reads values.get(\"county) so it now gest none every time.</li>\n</ol></span>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "EqzT",
+      "id": "kLmu",
       "code_hash": "a025edddc7a91cd9ec6677c987eccff8",
       "outputs": [
         {
@@ -812,7 +616,7 @@
       "console": []
     },
     {
-      "id": "WQjd",
+      "id": "IpqN",
       "code_hash": "02727882330bbac6f1fb23a505447fe4",
       "outputs": [
         {
@@ -825,117 +629,13 @@
       "console": []
     },
     {
-      "id": "iXej",
+      "id": "dxZZ",
       "code_hash": "8215f9ebc6f28525e2b517073c23577b",
       "outputs": [
         {
           "type": "data",
           "data": {
             "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"4-testing-the-ai-step\">4. Testing the AI Step</h1>\n<span class=\"paragraph\">One sentence that works tells you little. A test set is a list of sentences with the answer written next to each one before the model sees them. Run them all, and count how many come back right. When you change the instructions or the model, run the same list again and compare the count. Testing a model this way is called an <strong>eval</strong>.</span>\n<span class=\"paragraph\">Each answer below was written down from the database: Quincy and Wellesley are in Norfolk, Cambridge in Middlesex, Amherst in Hampshire.</span></span>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "EJmg",
-      "code_hash": "09974a1d3d61f299c39ed22320f36e3d",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>11</pre>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "UmEG",
-      "code_hash": "952d832927c900a4a13161c3ec5ac229",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='UmEG-0' random-id='4ab640a0-990b-bdbe-c293-c6f5eda2af3e'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;sentence&#92;&quot;:&#92;&quot;We want a house in Norfolk County for about &#36;650,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;650,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;650000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Looking around Worcester, budget 400k.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;400,000 Worcester&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;400000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;A condo near Cambridge, 1.1 million dollars.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;1,100,000 Middlesex&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;1100000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Something in Springfield for &#36;300,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;300,000 Hampden&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;300000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Our budget is half a million and we like Salem.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;500,000 Essex&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;500000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Retiring to Barnstable on the Cape, around &#36;900,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;900,000 Barnstable&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;900000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Close to Amherst for my job at the university, &#36;550,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;550,000 Hampshire&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;550000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;A family home in Quincy, 750 thousand.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;750,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;750000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;We are moving to Pittsfield and can spend &#36;350,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;350,000 Berkshire&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;350000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;sentence&#92;&quot;:&#92;&quot;Wellesley, a house with a yard, about &#36;1,200,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;1,200,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;1200000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:false}&#93;&quot;' data-total-rows='11' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;sentence&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;expected&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;the model&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;right&quot;,&#91;&quot;boolean&quot;,&quot;bool&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "vEBW",
-      "code_hash": "b6daee16131a700bb5e4f95a73e56bc2",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>How many came back right, and what it cost.</strong> Every reply carries <code>usage</code>, the tokens the request sent and the tokens the model wrote. The input count adds the tokens read from a cache (section 5 says what that is). OpenRouter passes each request to one of several companies that run this model, and they charge different prices. For the class key, the highest is $0.60 for a million input tokens and $2.40 for a million output tokens (read on 2026-11-30), so the next cell gives the most the whole test could have cost.</span></span>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "kLmu",
-      "code_hash": "f53135bff289c2f389b1bc822b90d182",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"right\": \"0 of 11\", \"input tokens\": 13577, \"output tokens\": 171, \"at most, in dollars\": \"text/plain+float:0.008557\"}"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "IpqN",
-      "code_hash": "84003f84435ac5373eb9c682c04b71d3",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Divide the cost by the number of sentences to get the cost of one user's request. Most of the input tokens are the instructions, sent again with every request.</span>\n<h2 id=\"d-a-sentence-of-your-own\">\u270f\ufe0f D \u00b7 A Sentence of Your Own</h2>\n<ol>\n<li>Add one sentence to <code>TEST_SENTENCES</code>, with its answer, that you expect the model to get wrong. Run the test again. Did it?</li>\n<li>In a markdown cell, write the count, the cost of one request, and what that cost would be if 1,000 people used your product once a day for a month.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Write a second version of <code>INSTRUCTIONS</code>, such as one that gives an example sentence and its JSON. Run the same 10 sentences with each version and compare the count and the cost.</span></span>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "ZSQN",
-      "code_hash": "8e70e936c4d2a12b3d2cd3bb31ff599d",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ol>\n<li>Every single county line came back as none but this may be due to the previous changes i made with the code</li>\n</ol></span>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "QDIr",
-      "code_hash": "7dfcb0ccd3dec4a6a35b14cacd82957f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">i am seeing the 0.008557 cost per request/11 = 0.0007779. for 1000 people, each making a request per day for 30 days this would equal 30,000 requests x 0.0007779= $23.34 per month</span></span>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "dxZZ",
-      "code_hash": "a57f5a059bb36440f30715e4e8a3f06f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"5-a-tool-and-a-loop\">5. A Tool and a Loop</h1>\n<span class=\"paragraph\">The instructions carry the list of counties on every request. If the list changes, someone has to change the instructions, and the list costs tokens every time. Instead, we can give the model a <strong>tool</strong>: a function in our code, with a name and a description the model reads. The model cannot run anything. When it wants the tool, its reply asks for it, our code runs the function, and we send the result back in the next request. The model then answers, or asks for another tool.</span>\n<span class=\"paragraph\">That loop is what an <strong>agent</strong> is: a model, the tools it may ask for, and code that runs them and sends back the results until the model is done. The agent in your editor runs the same loop, with tools that read files, edit them and run commands.</span>\n<span class=\"paragraph\">\u25b6\ufe0f The next cell defines the tool. <code>TOOL_DESCRIPTION</code> is what the model reads to decide whether to call it.</span></span>"
           }
         }
       ],
@@ -949,6 +649,89 @@
     },
     {
       "id": "TTti",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RKFZ",
+      "code_hash": "b6daee16131a700bb5e4f95a73e56bc2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>How many came back right, and what it cost.</strong> Every reply carries <code>usage</code>, the tokens the request sent and the tokens the model wrote. The input count adds the tokens read from a cache (section 5 says what that is). OpenRouter passes each request to one of several companies that run this model, and they charge different prices. For the class key, the highest is $0.60 for a million input tokens and $2.40 for a million output tokens (read on 2026-11-30), so the next cell gives the most the whole test could have cost.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "IaQp",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "IWgg",
+      "code_hash": "84003f84435ac5373eb9c682c04b71d3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Divide the cost by the number of sentences to get the cost of one user's request. Most of the input tokens are the instructions, sent again with every request.</span>\n<h2 id=\"d-a-sentence-of-your-own\">\u270f\ufe0f D \u00b7 A Sentence of Your Own</h2>\n<ol>\n<li>Add one sentence to <code>TEST_SENTENCES</code>, with its answer, that you expect the model to get wrong. Run the test again. Did it?</li>\n<li>In a markdown cell, write the count, the cost of one request, and what that cost would be if 1,000 people used your product once a day for a month.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Write a second version of <code>INSTRUCTIONS</code>, such as one that gives an example sentence and its JSON. Run the same 10 sentences with each version and compare the count and the cost.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "fCoF",
+      "code_hash": "5306b60bec591f57eb245c902f69b6e4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ol>\n<li>I added a sentence about Providence, expecting it to get the county wrong since Providence is actually in Rhode Island, not Massachusetts. It actually got it right, it guessed Bristol, which is the real Massachusetts county closest to Providence. All 12 sentences came back right, so my guess that this one would trip it up was wrong.</li>\n</ol></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LkGn",
+      "code_hash": "55a6f807575f0c7730dace5f38d7515f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ol start=\"2\">\n<li>12 out of 12 came back right. It cost about $0.001165 total for all 12 sentences, which works out to about $0.0000971 for one request. If 1,000 people used it once a day for a month, that's 30,000 requests, so it would cost around $2.91 a month.</li>\n</ol></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "zVRe",
+      "code_hash": "a57f5a059bb36440f30715e4e8a3f06f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"5-a-tool-and-a-loop\">5. A Tool and a Loop</h1>\n<span class=\"paragraph\">The instructions carry the list of counties on every request. If the list changes, someone has to change the instructions, and the list costs tokens every time. Instead, we can give the model a <strong>tool</strong>: a function in our code, with a name and a description the model reads. The model cannot run anything. When it wants the tool, its reply asks for it, our code runs the function, and we send the result back in the next request. The model then answers, or asks for another tool.</span>\n<span class=\"paragraph\">That loop is what an <strong>agent</strong> is: a model, the tools it may ask for, and code that runs them and sends back the results until the model is done. The agent in your editor runs the same loop, with tools that read files, edit them and run commands.</span>\n<span class=\"paragraph\">\u25b6\ufe0f The next cell defines the tool. <code>TOOL_DESCRIPTION</code> is what the model reads to decide whether to call it.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "woaO",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "HnMC",
       "code_hash": "089060aa5dc3d5bae2f4452380a6a37d",
       "outputs": [
         {
@@ -961,13 +744,13 @@
       "console": []
     },
     {
-      "id": "RKFZ",
+      "id": "wadT",
       "code_hash": null,
       "outputs": [],
       "console": []
     },
     {
-      "id": "IaQp",
+      "id": "VCRE",
       "code_hash": "8d07ad672f017b5f2307c7730910e210",
       "outputs": [
         {
@@ -980,7 +763,7 @@
       "console": []
     },
     {
-      "id": "IWgg",
+      "id": "hgqU",
       "code_hash": "94e0bb50118bcbbb38ef1f468d4fb3ac",
       "outputs": [
         {
@@ -993,7 +776,7 @@
       "console": []
     },
     {
-      "id": "fCoF",
+      "id": "PSUk",
       "code_hash": "4bdf19d75b098f4a87f52f629791d26b",
       "outputs": [
         {

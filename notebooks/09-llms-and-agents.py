@@ -310,33 +310,14 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    It seems like the words are shorter and started sounding less like real names.
+    After increasing the temperature the names are more crazy looking and longer. After i changed line 152 the names got shorter but got even crazier looking.
     """)
 
 
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    It printed ample  1: eadsston
-    sample  2: share
-    sample  3: sewnbor
-    sample  4: bongham
-    sample  5: angham
-    sample  6: ninmer
-    sample  7: rolle
-    sample  8: neston
-    sample  9: hamar
-    sample 10: coumen
-    sample 11: bratham
-    sample 12: arin
-    sample 13: pammar
-    sample 14: wentham
-    sample 15: wanlind
-    sample 16: nallest
-    sample 17: oropon
-    sample 18: marngham
-    sample 19: wayngling
-    sample 20: lesthiad
+    2. A lot of the made-up names end in -ham, like bongham, angham, bratham, wentham and marngham. Real Massachusetts towns do this too, like Wrentham, Needham and Dedham. Nobody told the model that, it just picked up on it from counting letters in the 351 real names.
     """)
 
 
@@ -452,11 +433,11 @@ def _(mo):
 
 
 @app.cell
-def _(MODEL, client, json, text_of, town_names):
+def _(MODEL, client, county_names, json, text_of):
     INSTRUCTIONS = (
         "Read what a home buyer wrote. Reply with JSON only, with two keys: "
         '"price", the price of the house in dollars as a number, and '
-        '"town", one of these Massachusetts towns: ' + ", ".join(town_names) + "."
+        '"county", one of these Massachusetts counties: ' + ", ".join(county_names) + "."
     )
 
     def read_json(text):
@@ -777,7 +758,7 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    3. Changing the county to town gave me more specific areas that could work for me
+    3. Changing the county to town in the instructions makes the model reply with a key named town instead of county. They check values only ever reads values.get("county) so it now gest none every time.
     """)
 
 
@@ -820,6 +801,7 @@ def _():
         ("We are moving to Pittsfield and can spend $350,000.", 350_000, "Berkshire"),
         ("Wellesley, a house with a yard, about $1,200,000.", 1_200_000, "Norfolk"),
         ("We want a beautiful home in Natick between 1.1 and 1.4 million.", 1_250_000, "Middlesex"),
+        ("Thinking about Providence, somewhere around $500,000.", 500_000, "Bristol"),
     ]
     len(TEST_SENTENCES)
     return (TEST_SENTENCES,)
@@ -883,14 +865,14 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    1. Every single county line came back as none but this may be due to the previous changes i made with the code
+    1. I added a sentence about Providence, expecting it to get the county wrong since Providence is actually in Rhode Island, not Massachusetts. It actually got it right, it guessed Bristol, which is the real Massachusetts county closest to Providence. All 12 sentences came back right, so my guess that this one would trip it up was wrong.
     """)
 
 
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    i am seeing the 0.008557 cost per request/11 = 0.0007779. for 1000 people, each making a request per day for 30 days this would equal 30,000 requests x 0.0007779= $23.34 per month
+    2. 12 out of 12 came back right. It cost about $0.001165 total for all 12 sentences, which works out to about $0.0000971 for one request. If 1,000 people used it once a day for a month, that's 30,000 requests, so it would cost around $2.91 a month.
     """)
 
 
